@@ -1,0 +1,422 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0b0b9fac32d48b9af710ca895bc3cc2, type: 3}
+  m_Name: DefaultCombatMotionLibrary
+  m_EditorClassIdentifier:
+  sharedTiming:
+    engagement: 0.18
+    chainedEngagement: 0.035
+    contact: 0.14
+    counterContact: 0.24
+    counterReaction: 0.48
+    blockedReaction: 0.34
+    settle: 0.12
+    chainedSettle: 0.035
+  motions:
+  - animationProfileId: animation.sword-one-handed
+    slot: 0
+    displayName: Schneller Seitenhieb
+    motion: 0
+    poseFamily: 1
+    anticipation: 0.18
+    strike: 0.24
+    hitStop: 0.035
+    hitReaction: 0.32
+    recovery: 0.26
+    lungeDistance: 310
+    stageTravel: 48
+    impactStrength: 0.75
+    lightAttackSwingCount: 3
+  - animationProfileId: animation.sword-one-handed
+    slot: 1
+    displayName: Schwerer Überkopfschlag
+    motion: 3
+    poseFamily: 1
+    anticipation: 0.46
+    strike: 0.34
+    hitStop: 0.075
+    hitReaction: 0.52
+    recovery: 0.4
+    lungeDistance: 350
+    stageTravel: 62
+    impactStrength: 1.15
+    lightAttackSwingCount: 3
+  - animationProfileId: animation.sword-one-handed
+    slot: 2
+    displayName: Klingensturm-Ansturm
+    motion: 4
+    poseFamily: 1
+    anticipation: 0.28
+    strike: 0.22
+    hitStop: 0.06
+    hitReaction: 0.4
+    recovery: 0.3
+    lungeDistance: 405
+    stageTravel: 76
+    impactStrength: 1
+    lightAttackSwingCount: 3
+  - animationProfileId: animation.sword-one-handed
+    slot: 3
+    displayName: Kreuzhieb
+    motion: 1
+    poseFamily: 1
+    anticipation: 0.1
+    strike: 0.19
+    hitStop: 0.035
+    hitReaction: 0.28
+    recovery: 0.14
+    lungeDistance: 325
+    stageTravel: 64
+    impactStrength: 0.82
+    lightAttackSwingCount: 3
+  - animationProfileId: animation.sword-one-handed
+    slot: 4
+    displayName: Aufwärtshieb
+    motion: 2
+    poseFamily: 1
+    anticipation: 0.11
+    strike: 0.2
+    hitStop: 0.04
+    hitReaction: 0.3
+    recovery: 0.14
+    lungeDistance: 335
+    stageTravel: 68
+    impactStrength: 0.88
+    lightAttackSwingCount: 3
+  - animationProfileId: animation.sword-one-handed
+    slot: 5
+    displayName: Durchbruch-Finisher
+    motion: 5
+    poseFamily: 1
+    anticipation: 0.4
+    strike: 0.3
+    hitStop: 0.105
+    hitReaction: 0.58
+    recovery: 0.38
+    lungeDistance: 445
+    stageTravel: 96
+    impactStrength: 1.45
+    lightAttackSwingCount: 3
+  - animationProfileId: animation.sword-one-handed
+    slot: 0
+    comboSignatureId: combo.five-light-rush
+    comboStep: 1
+    displayName: Blitz-Einstieg
+    motion: 0
+    poseFamily: 1
+    anticipation: 0.16
+    strike: 0.21
+    hitStop: 0.035
+    hitReaction: 0.28
+    recovery: 0.12
+    lungeDistance: 330
+    stageTravel: 24
+    impactStrength: 0.78
+    lightAttackSwingCount: 3
+  - animationProfileId: animation.sword-one-handed
+    slot: 0
+    comboSignatureId: combo.five-light-rush
+    comboStep: 2
+    displayName: Kreuzschnitt
+    motion: 1
+    poseFamily: 1
+    anticipation: 0.08
+    strike: 0.17
+    hitStop: 0.03
+    hitReaction: 0.25
+    recovery: 0.1
+    lungeDistance: 330
+    stageTravel: 18
+    impactStrength: 0.82
+    lightAttackSwingCount: 3
+  - animationProfileId: animation.sword-one-handed
+    slot: 0
+    comboSignatureId: combo.five-light-rush
+    comboStep: 3
+    displayName: Aufbrecher
+    motion: 12
+    poseFamily: 1
+    anticipation: 0.1
+    strike: 0.2
+    hitStop: 0.045
+    hitReaction: 0.34
+    recovery: 0.12
+    lungeDistance: 350
+    stageTravel: 0
+    impactStrength: 0.96
+    lightAttackSwingCount: 3
+  - animationProfileId: animation.sword-one-handed
+    slot: 0
+    comboSignatureId: combo.five-light-rush
+    comboStep: 4
+    displayName: Luft-Kreuzhieb
+    motion: 13
+    poseFamily: 1
+    anticipation: 0.08
+    strike: 0.18
+    hitStop: 0.05
+    hitReaction: 0.32
+    recovery: 0.1
+    lungeDistance: 365
+    stageTravel: 0
+    impactStrength: 1.04
+    lightAttackSwingCount: 3
+  - animationProfileId: animation.sword-one-handed
+    slot: 0
+    comboSignatureId: combo.five-light-rush
+    comboStep: 5
+    displayName: Fallender Abschluss
+    motion: 14
+    poseFamily: 1
+    anticipation: 0.28
+    strike: 0.26
+    hitStop: 0.11
+    hitReaction: 0.62
+    recovery: 0.34
+    lungeDistance: 430
+    stageTravel: 92
+    impactStrength: 1.5
+    lightAttackSwingCount: 3
+  - animationProfileId: animation.sword-greatsword
+    slot: 0
+    displayName: Breiter Großschwert-Hieb
+    motion: 0
+    poseFamily: 2
+    anticipation: 0.34
+    strike: 0.34
+    hitStop: 0.065
+    hitReaction: 0.46
+    recovery: 0.38
+    lungeDistance: 340
+    stageTravel: 58
+    impactStrength: 1.08
+  - animationProfileId: animation.sword-greatsword
+    slot: 1
+    displayName: Zerschmetternder Überkopfschlag
+    motion: 3
+    poseFamily: 2
+    anticipation: 0.58
+    strike: 0.42
+    hitStop: 0.11
+    hitReaction: 0.62
+    recovery: 0.5
+    lungeDistance: 375
+    stageTravel: 70
+    impactStrength: 1.42
+  - animationProfileId: animation.sword-greatsword
+    slot: 2
+    displayName: Kolossaler Durchbruch
+    motion: 4
+    poseFamily: 2
+    anticipation: 0.4
+    strike: 0.3
+    hitStop: 0.085
+    hitReaction: 0.5
+    recovery: 0.4
+    lungeDistance: 425
+    stageTravel: 82
+    impactStrength: 1.28
+  - animationProfileId: animation.sword-greatsword
+    slot: 3
+    displayName: Schwerer Rückschwung
+    motion: 1
+    poseFamily: 2
+    anticipation: 0.18
+    strike: 0.27
+    hitStop: 0.065
+    hitReaction: 0.38
+    recovery: 0.22
+    lungeDistance: 355
+    stageTravel: 70
+    impactStrength: 1.15
+  - animationProfileId: animation.sword-greatsword
+    slot: 4
+    displayName: Aufsteigender Spalter
+    motion: 2
+    poseFamily: 2
+    anticipation: 0.2
+    strike: 0.29
+    hitStop: 0.07
+    hitReaction: 0.4
+    recovery: 0.23
+    lungeDistance: 365
+    stageTravel: 74
+    impactStrength: 1.2
+  - animationProfileId: animation.sword-greatsword
+    slot: 5
+    displayName: Erdbrecher-Finisher
+    motion: 5
+    poseFamily: 2
+    anticipation: 0.54
+    strike: 0.4
+    hitStop: 0.13
+    hitReaction: 0.7
+    recovery: 0.5
+    lungeDistance: 475
+    stageTravel: 105
+    impactStrength: 1.6
+  - animationProfileId: animation.staff-casting
+    slot: 0
+    displayName: Schattenfunke
+    motion: 6
+    poseFamily: 3
+    anticipation: 0.2
+    strike: 0.3
+    hitStop: 0.035
+    hitReaction: 0.32
+    recovery: 0.24
+    lungeDistance: 24
+    stageTravel: 0
+    impactStrength: 0.72
+  - animationProfileId: animation.staff-casting
+    slot: 1
+    displayName: Dunkle Explosion
+    motion: 7
+    poseFamily: 3
+    anticipation: 0.48
+    strike: 0.42
+    hitStop: 0.08
+    hitReaction: 0.52
+    recovery: 0.38
+    lungeDistance: 18
+    stageTravel: 0
+    impactStrength: 1.2
+  - animationProfileId: animation.staff-casting
+    slot: 2
+    displayName: Leerenlanze
+    motion: 8
+    poseFamily: 3
+    anticipation: 0.32
+    strike: 0.34
+    hitStop: 0.06
+    hitReaction: 0.42
+    recovery: 0.3
+    lungeDistance: 32
+    stageTravel: 0
+    impactStrength: 1.02
+  - animationProfileId: animation.staff-casting
+    slot: 3
+    displayName: Kettenimpuls
+    motion: 9
+    poseFamily: 3
+    anticipation: 0.1
+    strike: 0.24
+    hitStop: 0.035
+    hitReaction: 0.28
+    recovery: 0.14
+    lungeDistance: 16
+    stageTravel: 0
+    impactStrength: 0.8
+  - animationProfileId: animation.staff-casting
+    slot: 4
+    displayName: Schattenlanze
+    motion: 10
+    poseFamily: 3
+    anticipation: 0.12
+    strike: 0.26
+    hitStop: 0.04
+    hitReaction: 0.3
+    recovery: 0.14
+    lungeDistance: 20
+    stageTravel: 0
+    impactStrength: 0.88
+  - animationProfileId: animation.staff-casting
+    slot: 5
+    displayName: Eklipsen-Finisher
+    motion: 11
+    poseFamily: 3
+    anticipation: 0.52
+    strike: 0.46
+    hitStop: 0.11
+    hitReaction: 0.62
+    recovery: 0.42
+    lungeDistance: 12
+    stageTravel: 0
+    impactStrength: 1.5
+  - animationProfileId: boss.unleashed
+    slot: 0
+    displayName: Abgrundsalve
+    motion: 9
+    poseFamily: 3
+    anticipation: 0.16
+    strike: 0.26
+    hitStop: 0.05
+    hitReaction: 0.34
+    recovery: 0.18
+    lungeDistance: 20
+    stageTravel: 0
+    impactStrength: 0.96
+  - animationProfileId: boss.unleashed
+    slot: 1
+    displayName: Finsterer Kollaps
+    motion: 7
+    poseFamily: 3
+    anticipation: 0.52
+    strike: 0.44
+    hitStop: 0.095
+    hitReaction: 0.58
+    recovery: 0.4
+    lungeDistance: 16
+    stageTravel: 0
+    impactStrength: 1.38
+  - animationProfileId: boss.unleashed
+    slot: 2
+    displayName: Sternenlose Lanze
+    motion: 8
+    poseFamily: 3
+    anticipation: 0.3
+    strike: 0.3
+    hitStop: 0.075
+    hitReaction: 0.46
+    recovery: 0.28
+    lungeDistance: 30
+    stageTravel: 0
+    impactStrength: 1.2
+  - animationProfileId: boss.unleashed
+    slot: 3
+    displayName: Rissimpuls
+    motion: 10
+    poseFamily: 3
+    anticipation: 0.085
+    strike: 0.21
+    hitStop: 0.045
+    hitReaction: 0.3
+    recovery: 0.12
+    lungeDistance: 18
+    stageTravel: 0
+    impactStrength: 1.02
+  - animationProfileId: boss.unleashed
+    slot: 4
+    displayName: Abgrundsalve
+    motion: 9
+    poseFamily: 3
+    anticipation: 0.16
+    strike: 0.26
+    hitStop: 0.05
+    hitReaction: 0.34
+    recovery: 0.18
+    lungeDistance: 20
+    stageTravel: 0
+    impactStrength: 0.96
+  - animationProfileId: boss.unleashed
+    slot: 5
+    displayName: Weltenfinsternis
+    motion: 11
+    poseFamily: 3
+    anticipation: 0.62
+    strike: 0.5
+    hitStop: 0.125
+    hitReaction: 0.7
+    recovery: 0.44
+    lungeDistance: 10
+    stageTravel: 0
+    impactStrength: 1.6

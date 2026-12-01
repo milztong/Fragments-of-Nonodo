@@ -1,0 +1,43 @@
+# .NET
+bin/
+obj/
+.vs/
+*.csproj.user
+.dotnet-home/
+.nuget-packages/
+TestResults/
+
+# Python local AI worker
+__pycache__/
+*.py[cod]
+.venv/
+.model-cache/
+.tools/
+services/weapon_ai_worker/models/
+/output/
+/training/weapon-lora/source/
+/training/weapon-lora/prepared/
+/training/weapon-lora/cache/
+
+# Unity (for the later client project)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+unity-*.log
+unity-*-results.xml
+TestResults-*.log
+TestResults-*.xml
+client/UnityClient/Assets/Plugins/Managed/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+/ffbe_asset_dump-main.zip

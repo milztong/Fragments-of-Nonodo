@@ -1,0 +1,553 @@
+VBCSCompilerServerWatchdog: watching VBCSCompiler (PID 36456)
+Built from '6000.3/staging' branch; Version is '6000.3.26f1 (de8167e7440c) revision 14582119'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Core' Language: 'de' Physical Memory: 16303 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-13T16:57:30Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Channel LicenseClient-hoang doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 35052)
+
+COMMAND LINE ARGUMENTS:
+D:\Unity\6000.3.26f1\Editor\Unity.exe
+-batchmode
+-projectPath
+D:\Coding Projects\stick-card-roguelike\client\UnityClient
+-runTests
+-testPlatform
+EditMode
+-testResults
+D:\Coding Projects\stick-card-roguelike\client\UnityClient\ffbe-source-frames-final-editmode.xml
+-logFile
+D:\Coding Projects\stick-card-roguelike\client\UnityClient\ffbe-source-frames-final-editmode.log
+Successfully changed project path to: D:\Coding Projects\stick-card-roguelike\client\UnityClient
+D:/Coding Projects/stick-card-roguelike/client/UnityClient
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [31456]  Target information:
+
+Player connection [31456]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 2836610356 [EditorId] 2836610356 [Version] 1048832 [Id] WindowsEditor(7,Tong) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [31456]  * "[IP] 192.168.45.1 [Port] 55504 [Flags] 2 [Guid] 2836610356 [EditorId] 2836610356 [Version] 1048832 [Id] WindowsEditor(7,Tong) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [31456]  * "[IP] 192.168.178.37 [Port] 55504 [Flags] 2 [Guid] 2836610356 [EditorId] 2836610356 [Version] 1048832 [Id] WindowsEditor(7,Tong) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [31456] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [31456] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-8" after 0.7 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-hoang" at "2026-11-13T16:57:33.1209594Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 35052, path: "D:/Unity/6000.3.26f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              c97033fd0b3c4e38b50485b0fe9c9461
+  Correlation Id:          8544f44eb03a61849825aa6d1db6aa08
+  External correlation Id: 6257093822673920070
+  Machine Id:              kWmrDWkJTqGrhH4i0xzmyGWvZxU=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-hoang" (connect: 2.91s, validation: 0.10s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-hoang-notifications" at "2026-11-13T16:57:33.2851922Z"
+[Licensing::Module] Connected to LicensingClient (PId: 35052, launch time: 0.01, total connection time: 3.07s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-4Q7C-ZPUW-ZM6W-QF6F-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 9071902462926-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.02
+[Licensing::Module] Licensing Background thread has ended after 3.13s
+[Licensing::Module] Licensing is initialized (took 2.08s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-4Q7C-ZPUW-ZM6W-QF6F-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 9071902462926-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 0.35 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.26f1 (de8167e7440c)
+[Subsystems] Discovering subsystems at path D:/Unity/6000.3.26f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Coding Projects/stick-card-roguelike/client/UnityClient/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 2070 SUPER (ID=0x1e84)
+    Vendor:          NVIDIA
+    VRAM:            7989 MB
+    App VRAM Budget: 7221 MB
+    Driver:          32.0.16.1656
+Initialize mono
+Mono path[0] = 'D:/Unity/6000.3.26f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Unity/6000.3.26f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Unity/6000.3.26f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56008
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Unity/6000.3.26f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-4Q7C-ZPUW-ZM6W-QF6F-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 9071902462926-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: D:/Unity/6000.3.26f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.045101 seconds.
+- Loaded All Assemblies, in  2.312 seconds
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.986 seconds
+Domain Reload Profiling: 3289ms
+	BeginReloadAssembly (1750ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (5ms)
+	RebuildCommonClasses (57ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (116ms)
+	LoadAllAssembliesAndSetupDomain (364ms)
+		LoadAssemblies (1742ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (354ms)
+			TypeCache.Refresh (351ms)
+				TypeCache.ScanAssembly (333ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (986ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (938ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (82ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (111ms)
+			ProcessInitializeOnLoadAttributes (193ms)
+			ProcessInitializeOnLoadMethodAttributes (545ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-4Q7C-ZPUW-ZM6W-QF6F-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 9071902462926-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 56 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.2d.animation@13.0.6 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.2d.animation@cd6c3841e39a)
+    com.unity.2d.aseprite@3.0.2 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.2d.aseprite@20edb5643ab5)
+    com.unity.ide.visualstudio@2.0.26 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.2d.common@12.0.4 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.2d.common@3e42aeccb30d)
+    com.unity.mathematics@1.3.3 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.collections@2.6.8 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.collections@84e8eb3fc12e)
+    com.unity.searcher@4.9.5 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.burst@1.8.30 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.burst@2f3d916873ea)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.5.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.test-framework.performance@8b56083ec0f0)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.2d.sprite@5b922524bd83)
+    com.unity.render-pipelines.universal@17.3.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.render-pipelines.universal@746735fb06f2)
+    com.unity.test-framework@1.6.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.test-framework@bd7f943e9647)
+    com.unity.ugui@2.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.ugui@0e6b3c20b946)
+    com.unity.modules.accessibility@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.0.5 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.render-pipelines.core@17.3.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.render-pipelines.core@9e589b64c45d)
+    com.unity.shadergraph@17.3.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.shadergraph@9b839d46559e)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.render-pipelines.universal-config@8dc1aab4af1d)
+    com.unity.2d.tilemap@1.0.0 (location: D:\Coding Projects\stick-card-roguelike\client\UnityClient\Library\PackageCache\com.unity.2d.tilemap@4d671073d7ba)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+Starting: D:\Unity\6000.3.26f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Coding Projects/stick-card-roguelike/client/UnityClient
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 16s
+[549/800    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[784/800    6s] Csc Library/Bee/artifacts/1900b0aE.dag/StickCardRoguelike.UnityClient.dll (+2 others)
+[787/800    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/StickCardRoguelike.UnityClient.PlayModeTests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/StickCardRoguelike.UnityClient.PlayModeTests.dll, with 139 defines and 267 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[788/800    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/StickCardRoguelike.UnityClient.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/StickCardRoguelike.UnityClient.dll, with 139 defines and 267 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[790/800    0s] CopyFiles Library/ScriptAssemblies/StickCardRoguelike.UnityClient.pdb
+[791/800    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/StickCardRoguelike.UnityClient.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/StickCardRoguelike.UnityClient.Editor.dll, with 137 defines and 274 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[795/800    0s] CopyFiles Library/ScriptAssemblies/StickCardRoguelike.UnityClient.dll
+[796/800    2s] Csc Library/Bee/artifacts/1900b0aE.dag/StickCardRoguelike.UnityClient.Tests.dll (+2 others)
+[797/800    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/StickCardRoguelike.UnityClient.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/StickCardRoguelike.UnityClient.Tests.dll, with 137 defines and 277 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[798/800    0s] CopyFiles Library/ScriptAssemblies/StickCardRoguelike.UnityClient.Tests.pdb
+[799/800    0s] CopyFiles Library/ScriptAssemblies/StickCardRoguelike.UnityClient.Tests.dll
+*** Tundra build success (13.73 seconds), 11 items updated, 800 evaluated
+AssetDatabase: script compilation time: 19.458402s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  5.454 seconds
+Start importing Assets/Resources/FFBECombat/100000102 using Guid(153fd522478ffad41a0359c5af4cdafd) (DefaultImporter) -> (artifact id: 'c932dc88b7f5f4d5f139ba632b9b5ce9') in 0.0292758 seconds
+Start importing Assets/Resources/FFBECombat/100000102/magic using Guid(311057f8adb8f5541af9d8f00633038e) (DefaultImporter) -> (artifact id: '7cdf282c81425f2a336db7e8b58a2c04') in 0.0097295 seconds
+Start importing Assets/Resources/FFBECombat/100000102/2move using Guid(319a736ccbeea584ebfa6094e5e29b2e) (DefaultImporter) -> (artifact id: 'd05e978dfcb24d2fa157e8f9e36fc882') in 0.0083336 seconds
+Start importing Assets/Resources/FFBECombat/100000102/3atk using Guid(6379834ce4496d94eb470d9a0c442192) (DefaultImporter) -> (artifact id: '3a49e70073ba78bee06183c65fd4504b') in 0.0097826 seconds
+Start importing Assets/Resources/FFBECombat/100000102/limitatk using Guid(b7d3aac208299b94399cff6db59c6f4f) (DefaultImporter) -> (artifact id: 'c61ddd753357072849e2efc5c62825b6') in 0.0077733 seconds
+Start importing Assets/Resources/FFBECombat/100000102/magicatk using Guid(3ff21e15adb15ed438d85d0f96641a41) (DefaultImporter) -> (artifact id: '22e251ab8b36410e5f6acc6633fbebe6') in 0.0033309 seconds
+Refreshing native plugins compatible for Editor in 1.80 ms, found 1 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  8.826 seconds
+Domain Reload Profiling: 14261ms
+	BeginReloadAssembly (409ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (34ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (149ms)
+	RebuildCommonClasses (51ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (55ms)
+	LoadAllAssembliesAndSetupDomain (4902ms)
+		LoadAssemblies (4842ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (227ms)
+			TypeCache.Refresh (152ms)
+				TypeCache.ScanAssembly (139ms)
+			BuildScriptInfoCaches (60ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (8827ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (6917ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (39ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (234ms)
+			ProcessInitializeOnLoadAttributes (5025ms)
+			ProcessInitializeOnLoadMethodAttributes (1587ms)
+			AfterProcessingInitializeOnLoad (19ms)
+			EditorAssembliesLoaded (6ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (78ms)
+Start importing Assets/Resources/FFBECombat/100000102/limitatk/atlas_000.png using Guid(123e5bf428375c14184992e6aaa815e0) (TextureImporter) -> (artifact id: 'bbad0fdf664646ccbf847fc4840cf3ed') in 0.3181056 seconds
+Start importing Assets/Resources/FFBECombat/100000102/magicatk/atlas_000.png using Guid(42c94e333d940ed44a66a40607e1377d) (TextureImporter) -> (artifact id: '7d1c2873ed49bf20936240c19601a3d4') in 0.0281879 seconds
+Start importing Assets/Resources/FFBECombat/100000102/2move/atlas_000.png using Guid(137d779488fdd844ead5447397434d54) (TextureImporter) -> (artifact id: '6203462c9f0c89b8f5d7332eae3448c7') in 0.0135023 seconds
+Start importing Assets/Resources/FFBECombat/100000102/magic/atlas_000.png using Guid(45a66670f39997946881b764c8cb1d96) (TextureImporter) -> (artifact id: '405bab7985ab196f2c9346545032a13b') in 0.026578 seconds
+Start importing Assets/Resources/FFBECombat/100000102/3atk/atlas_000.png using Guid(9831a3662e3f6944ba1f03b6d9c50a1c) (TextureImporter) -> (artifact id: 'e585256bf79f10d422dd7cd64e162f4e') in 0.0243107 seconds
+Start importing Assets/Resources/FFBECombat/100000102/2move/manifest.json using Guid(5391ab52255b797408d60f9aa925fd1d) (TextScriptImporter) -> (artifact id: '70a1e28c91b0fd0b6206a569d76080b3') in 0.0164631 seconds
+Start importing Assets/Resources/FFBECombat/100000102/magic/manifest.json using Guid(66b41e64d8e52cc4ea9f0c90f05a8f51) (TextScriptImporter) -> (artifact id: 'fbc443812f73703473034a66a64cd39b') in 0.004833 seconds
+Start importing Assets/Resources/FFBECombat/100000102/limitatk/manifest.json using Guid(1738544b88a91d04fa1a59113b8b78e2) (TextScriptImporter) -> (artifact id: 'e4cee935bdd0dd2d1ca99ae391d34855') in 0.0049243 seconds
+Start importing Assets/Resources/FFBECombat/100000102/magicatk/manifest.json using Guid(1806f7e479f381e41b5a6de5c6faed1c) (TextScriptImporter) -> (artifact id: 'ab16ca774645b0396d34f820c537dce9') in 0.0049404 seconds
+Start importing Assets/Resources/FFBECombat/100000102/3atk/manifest.json using Guid(d9c05d726ea8cc542ae6c03e32664cf0) (TextScriptImporter) -> (artifact id: '5b449f8d99630032be8c93defb5e5e73') in 0.0047981 seconds
+Refreshing native plugins compatible for Editor in 1.86 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=6db5cd2d660f4e0449df820c8e276dd4): Total: 41.440 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=16 (actual=16, local cache=0, cache server=0)
+		Asset DB Process Time: managed=84 ms, native=11109 ms
+		Asset DB Callback time: managed=4494 ms, native=729 ms
+		Scripting: domain reloads=1, domain reload time=5455 ms, compile time=19460 ms, other=96 ms
+		Project Asset Count: scripts=1026, non-scripts=2426
+		Asset File Changes: new=0, changed=18, moved=0, deleted=163
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 43.426ms
+	ApplyChangesToAssetFolders: 0.909ms
+	Scan: 250.931ms
+	OnSourceAssetsModified: 1.677ms
+	CategorizeAssetsWithTransientArtifact: 203.446ms
+	ProcessAssetsWithTransientArtifactChanges: 71.741ms
+	UnregisterDeletedAssets: 0.038ms
+	CategorizeAssets: 68.536ms
+	ImportOutOfDateAssets: 9654.471ms (-10609.406ms without children)
+		ImportManagerImport: 799.817ms (6.628ms without children)
+			ImportInProcess: 792.966ms
+			UpdateCategorizedAssets: 0.223ms
+		CompileScripts: 19459.924ms
+		ReloadNativeAssets: 0.024ms
+		UnloadImportedAssets: 2.198ms
+		ReloadImportedAssets: 0.001ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.714ms
+		InitializingProgressBar: 0.007ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 1.192ms
+	PostProcessAllAssets: 5139.743ms
+	Hotreload: 44.005ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 1.926ms
+	PersistCurrentRevisions: 1.242ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 3.566ms
+	Untracked: 25957.554ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.82 seconds
+Scanning for USB devices : 1.903ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-UnityClient
+Unloading 59 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4392 unused Assets / (11.6 MB). Loaded Objects now: 5185.
+Memory consumption went from 199.4 MB to 187.7 MB.
+Total: 24.617900 ms (FindLiveObjects: 0.642100 ms CreateObjectMapping: 0.850100 ms MarkObjects: 17.494800 ms  DeleteObjects: 5.629700 ms)
+
+[Project] Loading completed in 69.259 seconds
+	Project init time: 				58.620 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		2.816 seconds
+		Asset Database init time: 		6.535 seconds
+		Global illumination init time: 	0.013 seconds
+		Assemblies load time: 			3.391 seconds
+		Unity extensions init time: 	0.008 seconds
+		Asset Database refresh time: 	41.443 seconds
+	Scene opening time: 			10.367 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1794589119435,"processId":8,"projectLoad":69.2594237,"projectInit":58.6204647,"templateInit":0.0,"packageManagerInit":2.816249,"assetDatabaseInit":6.534688,"globalIlluminationInit":0.0134071,"assembliesLoad":3.3906763,"unityExtensionsInit":0.0077626,"assetDatabaseRefresh":41.4431966,"sceneOpening":10.3671765}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1794589119436,"processId":8,"editorVersion":"6000.3.26f1 (de8167e7440c)","branch":"6000.3/staging","buildType":"Release","platform":"Windows"}
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-4Q7C-ZPUW-ZM6W-QF6F-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 9071902462926-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully resolved entitlement details
+Running tests for ExecutionSettings with details:
+targetPlatform = 
+playerHeartbeatTimeout = 600
+filters[0] = 
+   Filter with settings:
+   testMode = EditMode
+   targetPlatform = 
+   testNames = null
+   groupNames = null
+   categoryNames = null
+   assemblyNames = null
+ignoreTests = {}
+featureFlags = null
+
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:InitializeAndExecuteRun (string[]) (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/Executer.cs:53)
+UnityEditor.TestTools.TestRunner.CommandLineTest.TestStarter:InitializeAndExecuteRun () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/TestStarter.cs:64)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/Executer.cs Line: 53)
+
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+[UnityConnectServicesConfig] config is NOT valid, switching to default
+Created GICache directory at C:/Users/hoang/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.038s, timestamps: [69.304 - 69.343]
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (40.2 KB). Loaded Objects now: 5208.
+Memory consumption went from 165.7 MB to 165.6 MB.
+Total: 7.663500 ms (FindLiveObjects: 0.263600 ms CreateObjectMapping: 0.159800 ms MarkObjects: 7.214700 ms  DeleteObjects: 0.023100 ms)
+
+Executing IPrebuildSetup for: Unity.PerformanceTesting.Editor.TestRunBuilder.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<ExecuteMethods>d__8<UnityEngine.TestTools.IPrebuildSetup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:48)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<Execute>d__7<UnityEngine.TestTools.IPrebuildSetup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:34)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteStep () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:173)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteCallback () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:108)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs Line: 48)
+
+Saving results to: C:/Users/hoang/AppData/LocalLow/DefaultCompany/UnityClient\TestResults.xml
+Saving results to: D:\Coding Projects\stick-card-roguelike\client\UnityClient\ffbe-source-frames-final-editmode.xml
+Executing IPostBuildCleanup for: Unity.PerformanceTesting.Editor.TestRunBuilder.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<ExecuteMethods>d__8<UnityEngine.TestTools.IPostBuildCleanup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:48)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<Execute>d__7<UnityEngine.TestTools.IPostBuildCleanup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:34)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteStep () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:173)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteCallback () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:108)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs Line: 48)
+
+Unloading 20 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 19 unused Assets / (10.1 KB). Loaded Objects now: 5399.
+Memory consumption went from 214.2 MB to 214.2 MB.
+Total: 13.299000 ms (FindLiveObjects: 0.305700 ms CreateObjectMapping: 0.232300 ms MarkObjects: 12.666900 ms  DeleteObjects: 0.093100 ms)
+
+DisplayProgressbar: Undo
+Test run completed. Exiting with code 0 (Ok). Run completed.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitApplication (UnityEditor.TestTools.TestRunner.CommandLineTest.Executer/ReturnCodes,string) (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/Executer.cs:81)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitIfRunIsCompleted () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/Executer.cs:74)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/Executer.cs Line: 81)
+
+Killing ADB server in 2,4503057 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-hoang-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-hoang channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1794589130160,"processId":8,"allocatedMemory":14487703,"memoryLabels":[{"Default":14409},{"Permanent":15236},{"NewDelete":68411},{"Thread":4237960},{"Manager":19453},{"VertexData":8},{"Geometry":816},{"Texture":296},{"Shader":79331},{"Material":24},{"GfxDevice":57928},{"Animation":392},{"Audio":3040},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":592},{"Input":14984},{"JobScheduler":33024},{"TextLib":280},{"Mono":32},{"MonoCode":64},{"ScriptingNativeRuntime":155060},{"BaseObject":1720960},{"Resource":1336},{"Renderer":3000},{"Transform":4685},{"File":1016},{"WebCam":616},{"Culling":32},{"Terrain":11394},{"Wind":24},{"STL":40},{"String":13570},{"DynamicArray":100443},{"HashMap":97432},{"Utility":2659462},{"Curl":2559},{"PoolAlloc":2152},{"AI":80},{"TypeTree":13861},{"ScriptManager":512},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":112},{"GI":7792},{"Director":8240},{"CloudService":288},{"WebRequest":552},{"VR":47994},{"SceneManager":504},{"Video":208},{"LazyScriptCache":32},{"Camera":17},{"Secure":2377},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":336},{"Hierarchy":608},{"CoreStats":13112},{"Identifiers":6480},{"Gui":96},{"EditorUtility":109625},{"VersionControl":4},{"Undo":947},{"AssetDatabase":4556428},{"EditorGi":328},{"UnityConnect":29232},{"Upm":1896},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3222},{"Licensing":1264},{"AssetReference":32},{"IPCStream":32}]}

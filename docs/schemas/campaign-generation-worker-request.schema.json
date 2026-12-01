@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stick-card-roguelike.local/schemas/campaign-generation-worker-request.schema.json",
+  "title": "Campaign generation worker request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["formatVersion", "requestId", "theme", "languageCode", "length", "difficulty", "seed", "allowedContent", "invalidDraft", "issues"],
+  "properties": {
+    "formatVersion": { "const": 2 },
+    "requestId": { "$ref": "#/$defs/id" },
+    "theme": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "languageCode": { "type": "string", "pattern": "^[A-Za-z]{2,3}(?:-[A-Za-z]{2})?$", "maxLength": 16 },
+    "length": { "enum": ["Short", "Standard", "Long"] },
+    "difficulty": { "enum": ["Relaxed", "Standard", "Brutal"] },
+    "seed": { "type": "integer", "minimum": 0, "maximum": 2147483647 },
+    "allowedContent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["encounters", "rewardTemplates"],
+      "properties": {
+        "encounters": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 64,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "displayName", "allowedKinds"],
+            "properties": {
+              "id": { "$ref": "#/$defs/referenceId" },
+              "displayName": { "type": "string", "minLength": 1, "maxLength": 80 },
+              "allowedKinds": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 3,
+                "uniqueItems": true,
+                "items": { "enum": ["Battle", "EliteBattle", "BossBattle"] }
+              }
+            }
+          }
+        },
+        "rewardTemplates": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 128,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["templateId", "kind"],
+            "properties": {
+              "templateId": { "$ref": "#/$defs/referenceId" },
+              "kind": { "enum": ["Card", "Weapon"] }
+            }
+          }
+        }
+      }
+    },
+    "invalidDraft": { "oneOf": [{ "type": "null" }, { "$ref": "campaign-generation-worker-response.schema.json#/$defs/draft" }] },
+    "issues": {
+      "oneOf": [
+        { "type": "null" },
+        { "type": "array", "minItems": 1, "maxItems": 16, "items": { "type": "string", "minLength": 1, "maxLength": 64 } }
+      ]
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$", "maxLength": 64 },
+    "referenceId": { "type": "string", "pattern": "^[a-z][a-z0-9]*(?:[.\\/-][a-z0-9]+)*$", "maxLength": 96 }
+  }
+}

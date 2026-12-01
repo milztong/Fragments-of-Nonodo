@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "frames": [
+    { "pose": "GuardLow", "weaponSocketX": 0.83, "weaponSocketY": 1.31, "weaponAngle": -125.0, "weaponBehindBody": false },
+    { "pose": "Guard", "weaponSocketX": 0.79, "weaponSocketY": 1.93, "weaponAngle": -25.0, "weaponBehindBody": false },
+    { "pose": "GuardHigh", "weaponSocketX": 0.79, "weaponSocketY": 2.67, "weaponAngle": -25.0, "weaponBehindBody": false },
+    { "pose": "Windup", "weaponSocketX": -1.15, "weaponSocketY": 2.17, "weaponAngle": 35.0, "weaponBehindBody": true },
+    { "pose": "SlashHigh", "weaponSocketX": 1.42, "weaponSocketY": 3.06, "weaponAngle": -45.0, "weaponBehindBody": false, "hasContactAnchor": true, "contactAnchorX": 0.02, "contactAnchorY": 2.42 },
+    { "pose": "SlashLow", "weaponSocketX": 1.46, "weaponSocketY": 1.60, "weaponAngle": -125.0, "weaponBehindBody": false, "hasContactAnchor": true, "contactAnchorX": 0.04, "contactAnchorY": 1.58 },
+    { "pose": "SlashThrust", "weaponSocketX": 1.62, "weaponSocketY": 1.97, "weaponAngle": -90.0, "weaponBehindBody": false, "hasContactAnchor": true, "contactAnchorX": 0.08, "contactAnchorY": 2.02 },
+    { "pose": "Pressure", "weaponSocketX": 1.30, "weaponSocketY": 2.01, "weaponAngle": -65.0, "weaponBehindBody": false },
+    { "pose": "HitHigh", "weaponSocketX": 0.08, "weaponSocketY": 3.18, "weaponAngle": -10.0, "weaponBehindBody": false, "hasContactAnchor": true, "contactAnchorX": -0.08, "contactAnchorY": 2.42 },
+    { "pose": "HitLow", "weaponSocketX": 1.19, "weaponSocketY": 1.46, "weaponAngle": -110.0, "weaponBehindBody": false, "hasContactAnchor": true, "contactAnchorX": -0.05, "contactAnchorY": 1.58 },
+    { "pose": "Recoil", "weaponSocketX": 0.28, "weaponSocketY": 2.63, "weaponAngle": 20.0, "weaponBehindBody": true },
+    { "pose": "Parry", "weaponSocketX": 1.03, "weaponSocketY": 2.32, "weaponAngle": -15.0, "weaponBehindBody": false },
+    { "pose": "CounterReady", "weaponSocketX": 0.83, "weaponSocketY": 2.32, "weaponAngle": -10.0, "weaponBehindBody": false },
+    { "pose": "Airborne", "weaponSocketX": 1.03, "weaponSocketY": 2.56, "weaponAngle": -80.0, "weaponBehindBody": true },
+    { "pose": "Grounded", "weaponSocketX": -0.59, "weaponSocketY": 0.21, "weaponAngle": 90.0, "weaponBehindBody": true }
+  ]
+}

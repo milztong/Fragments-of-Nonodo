@@ -1,0 +1,235 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b8dca2e01c44fa9a5b50ab2df1d6852, type: 3}
+  m_Name: DefaultCombatPresentationStyle
+  m_EditorClassIdentifier:
+  arena:
+    background: {r: 0.23921569, g: 0.3019608, b: 0.4, a: 1}
+    horizon: {r: 0.32156864, g: 0.4, b: 0.52156866, a: 1}
+    floor: {r: 0.18039216, g: 0.23137255, b: 0.30980393, a: 1}
+    player: {r: 0.21176471, g: 0.6431373, b: 0.8509804, a: 1}
+    enemy: {r: 0.5529412, g: 0.35686275, b: 0.81960785, a: 1}
+    gold: {r: 0.9490196, g: 0.72156864, b: 0.29411766, a: 1}
+    white: {r: 0.95686275, g: 0.96862745, b: 0.9882353, a: 1}
+    muted: {r: 0.5764706, g: 0.627451, b: 0.7137255, a: 1}
+    headlineFontSize: 30
+    actionFontSize: 21
+    outcomeFontSize: 34
+    actorLabelFontSize: 18
+    endSequenceDuration: 0.42
+    endSequenceZoom: 0.94
+  hud:
+    panel: {r: 0.055, g: 0.075, b: 0.12, a: 0}
+    track: {r: 0.02, g: 0.028, b: 0.05, a: 0.72}
+    showIntroHealth: 1
+    showPersistentHealth: 0
+    showHealthOnValueChange: 1
+    showRoundEndHealth: 1
+    showRoundEndLabel: 0
+    showWeaponText: 0
+    exchangeFontSize: 18
+    comboFontSize: 22
+    statusFontSize: 16
+    nameFontSize: 17
+    weaponFontSize: 11
+    healthFontSize: 13
+  playbackControls:
+    autoHideSeconds: 2.5
+    playbackSpeeds:
+    - 0.5
+    - 1
+    - 1.5
+    panelSize: {x: 420, y: 108}
+    margin: {x: 24, y: 24}
+    buttonGap: 12
+    panel: {r: 0.025, g: 0.035, b: 0.065, a: 0.88}
+    button: {r: 0.12, g: 0.17, b: 0.27, a: 0.96}
+    text: {r: 0.96, g: 0.97, b: 0.99, a: 1}
+    fontSize: 24
+  status:
+    bleedPanel: {r: 0.42, g: 0.025, b: 0.055, a: 0.94}
+    bleedText: {r: 1, g: 0.34, b: 0.36, a: 1}
+    poisonPanel: {r: 0.09, g: 0.25, b: 0.045, a: 0.94}
+    poisonText: {r: 0.55, g: 1, b: 0.34, a: 1}
+    widgetSize: {x: 276, y: 44}
+    badgeSize: {x: 128, y: 38}
+    badgeOffset: 70
+    fontSize: 15
+  stickFigures:
+    ink: {r: 0.09, g: 0.095, b: 0.105, a: 1}
+    accentAlpha: 0.92
+    identityRingThickness: 2
+    jointOverlap: 4
+    swordsman:
+      rootSize: {x: 270, y: 345}
+      torsoSize: {x: 32, y: 116}
+      torsoPosition: {x: 0, y: 178}
+      headSize: {x: 82, y: 82}
+      headPosition: {x: 0, y: 276}
+      upperArmSize: {x: 23, y: 78}
+      forearmSize: {x: 20, y: 72}
+      shoulderHeight: 231
+      shoulderSpread: 7
+      thighSize: {x: 26, y: 92}
+      shinSize: {x: 22, y: 88}
+      hipHeight: 116
+      hipSpread: 7
+      jointSize: 22
+      footSize: {x: 42, y: 17}
+    darkMage:
+      rootSize: {x: 260, y: 350}
+      torsoSize: {x: 25, y: 128}
+      torsoPosition: {x: 0, y: 176}
+      headSize: {x: 76, y: 76}
+      headPosition: {x: 0, y: 280}
+      upperArmSize: {x: 19, y: 82}
+      forearmSize: {x: 17, y: 78}
+      shoulderHeight: 235
+      shoulderSpread: 5
+      thighSize: {x: 22, y: 94}
+      shinSize: {x: 18, y: 91}
+      hipHeight: 116
+      hipSpread: 5
+      jointSize: 19
+      footSize: {x: 37, y: 14}
+  responsiveLayout:
+    respectSafeArea: 1
+    portraitAspectThreshold: 1
+    landscape:
+      referenceResolution: {x: 1920, y: 1080}
+      screenMatch: 0.5
+      horizonAnchorMin: {x: 0, y: 0.16}
+      horizonAnchorMax: {x: 1, y: 0.62}
+      floorAnchorMin: {x: 0, y: 0}
+      floorAnchorMax: {x: 1, y: 0.2}
+      headlineAnchorMin: {x: 0.35, y: 0.88}
+      headlineAnchorMax: {x: 0.65, y: 0.97}
+      actionAnchorMin: {x: 0.3, y: 0.8}
+      actionAnchorMax: {x: 0.7, y: 0.875}
+      outcomeAnchorMin: {x: 0.15, y: 0.08}
+      outcomeAnchorMax: {x: 0.85, y: 0.18}
+      cameraStageAnchorMin: {x: 0, y: 0.12}
+      cameraStageAnchorMax: {x: 1, y: 0.8}
+      enemyHome: {x: -520, y: -245}
+      playerHome: {x: 520, y: -245}
+      statusAnchorOffset: {x: 0, y: 365}
+      enemyLabelAnchor: {x: 0.23, y: 0.06}
+      playerLabelAnchor: {x: 0.77, y: 0.06}
+      actorLabelSize: {x: 260, y: 40}
+      enemyPanelAnchorMin: {x: 0.025, y: 0.865}
+      enemyPanelAnchorMax: {x: 0.33, y: 0.965}
+      playerPanelAnchorMin: {x: 0.67, y: 0.865}
+      playerPanelAnchorMax: {x: 0.975, y: 0.965}
+      exchangeAnchorMin: {x: 0.3, y: 0.735}
+      exchangeAnchorMax: {x: 0.7, y: 0.79}
+      comboAnchorMin: {x: 0.42, y: 0.68}
+      comboAnchorMax: {x: 0.58, y: 0.735}
+      statusAnchorMin: {x: 0.33, y: 0.18}
+      statusAnchorMax: {x: 0.67, y: 0.23}
+      nameAnchorMin: {x: 0.04, y: 0.62}
+      nameAnchorMax: {x: 0.96, y: 0.96}
+      weaponAnchorMin: {x: 0.04, y: 0.37}
+      weaponAnchorMax: {x: 0.96, y: 0.64}
+      healthAnchorMin: {x: 0.04, y: 0.08}
+      healthAnchorMax: {x: 0.96, y: 0.34}
+    portrait:
+      referenceResolution: {x: 1080, y: 1920}
+      screenMatch: 0.5
+      horizonAnchorMin: {x: 0, y: 0.22}
+      horizonAnchorMax: {x: 1, y: 0.64}
+      floorAnchorMin: {x: 0, y: 0}
+      floorAnchorMax: {x: 1, y: 0.26}
+      headlineAnchorMin: {x: 0.15, y: 0.79}
+      headlineAnchorMax: {x: 0.85, y: 0.86}
+      actionAnchorMin: {x: 0.08, y: 0.735}
+      actionAnchorMax: {x: 0.92, y: 0.795}
+      outcomeAnchorMin: {x: 0.08, y: 0.12}
+      outcomeAnchorMax: {x: 0.92, y: 0.19}
+      cameraStageAnchorMin: {x: 0.02, y: 0.24}
+      cameraStageAnchorMax: {x: 0.98, y: 0.65}
+      enemyHome: {x: -260, y: -190}
+      playerHome: {x: 260, y: -190}
+      statusAnchorOffset: {x: 0, y: 365}
+      enemyLabelAnchor: {x: 0.26, y: 0.04}
+      playerLabelAnchor: {x: 0.74, y: 0.04}
+      actorLabelSize: {x: 220, y: 40}
+      enemyPanelAnchorMin: {x: 0.04, y: 0.88}
+      enemyPanelAnchorMax: {x: 0.48, y: 0.96}
+      playerPanelAnchorMin: {x: 0.52, y: 0.88}
+      playerPanelAnchorMax: {x: 0.96, y: 0.96}
+      exchangeAnchorMin: {x: 0.15, y: 0.68}
+      exchangeAnchorMax: {x: 0.85, y: 0.73}
+      comboAnchorMin: {x: 0.28, y: 0.63}
+      comboAnchorMax: {x: 0.72, y: 0.68}
+      statusAnchorMin: {x: 0.12, y: 0.2}
+      statusAnchorMax: {x: 0.88, y: 0.245}
+      nameAnchorMin: {x: 0.04, y: 0.62}
+      nameAnchorMax: {x: 0.96, y: 0.96}
+      weaponAnchorMin: {x: 0.04, y: 0.37}
+      weaponAnchorMax: {x: 0.96, y: 0.64}
+      healthAnchorMin: {x: 0.04, y: 0.08}
+      healthAnchorMax: {x: 0.96, y: 0.34}
+  phaseMotion:
+    playerFocusIdleSpeed: 0.35
+    enemyFocusIdleSpeed: 0.25
+    enemyFocusIdleOffset: 0.55
+    focusAuraIntensity: 0.35
+    focusCameraTilt: -1.4
+    eyeBaseIntensity: 0.28
+    eyePulseIntensity: 0.72
+    auraBaseIntensity: 0.42
+    auraPulseIntensity: 0.58
+    trailRiseIntensity: 0.65
+    trailPulseIntensity: 0.35
+    contactPulseIntensity: 0.45
+    flashAlpha: 0.16
+    shakeFade: 0.45
+    shakeStrength: 9
+    shakeCycles: 12
+    verticalShake: 2.5
+    revealBaseIntensity: 0.68
+    revealBreathAmplitude: 0.14
+    revealBreathCycles: 2
+    revealTrailScale: 0.72
+    revealEnemyIdleOffset: 0.4
+    revealZoomPullback: 0.035
+  phaseTransitions:
+  - planStyle: 0
+    accentColor: {r: 0.9490196, g: 0.72156864, b: 0.29411766, a: 1}
+    veilColor: {r: 0.08, g: 0.03, b: 0.13, a: 0.58}
+    focusDuration: 0.38
+    surgeDuration: 0.58
+    revealDuration: 0.9
+    focusZoom: 1.16
+    eyePulseCount: 2
+    persistentAuraIntensity: 0.18
+    persistentEyeIntensity: 0.08
+  - planStyle: 1
+    accentColor: {r: 0.9490196, g: 0.72156864, b: 0.29411766, a: 1}
+    veilColor: {r: 0.08, g: 0.03, b: 0.13, a: 0.58}
+    focusDuration: 0.38
+    surgeDuration: 0.58
+    revealDuration: 0.9
+    focusZoom: 1.16
+    eyePulseCount: 2
+    persistentAuraIntensity: 0.18
+    persistentEyeIntensity: 0.08
+  - planStyle: 2
+    accentColor: {r: 0.7647059, g: 0.29803923, b: 1, a: 1}
+    veilColor: {r: 0.12, g: 0.015, b: 0.2, a: 0.72}
+    focusDuration: 0.46
+    surgeDuration: 0.72
+    revealDuration: 1.05
+    focusZoom: 1.22
+    eyePulseCount: 3
+    persistentAuraIntensity: 0.34
+    persistentEyeIntensity: 0.2

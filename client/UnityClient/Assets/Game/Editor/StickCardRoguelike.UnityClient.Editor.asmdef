@@ -1,0 +1,22 @@
+{
+  "name": "StickCardRoguelike.UnityClient.Editor",
+  "rootNamespace": "StickCardRoguelike.UnityClient.Editor",
+  "references": [
+    "StickCardRoguelike.UnityClient",
+    "Unity.ugui"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Game.Domain.dll",
+    "Game.Content.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,20 @@
+{
+  "characters": [
+    {
+      "characterId": "Rain",
+      "sourceUnitId": "100000102",
+      "scale": 1.0,
+      "groundOffset": 0.0,
+      "contactHeight": 1.72,
+      "animationKeys": ["standby", "2move", "3atk", "dying"]
+    },
+    {
+      "characterId": "Lasswell",
+      "sourceUnitId": "100000202",
+      "scale": 1.0,
+      "groundOffset": 0.0,
+      "contactHeight": 1.72,
+      "animationKeys": ["standby", "2move", "3atk", "dying"]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Install PyTorch from the CUDA wheel index first; see scripts/setup-ai-worker.ps1.
+diffusers==0.41.0
+transformers>=4.48,<6
+accelerate>=1.2,<2
+peft>=0.14,<1
+safetensors>=0.4.5,<1
+Pillow>=10,<13

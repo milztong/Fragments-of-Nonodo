@@ -1,0 +1,34 @@
+{
+  "profiles": [
+    {
+      "motionPrefix": "duel.light.triple",
+      "targetSpacing": 1.45,
+      "approachLead": 0.18,
+      "releaseTail": 0.12
+    },
+    {
+      "motionPrefix": "duel.heavy",
+      "targetSpacing": 1.35,
+      "approachLead": 0.22,
+      "releaseTail": 0.16
+    },
+    {
+      "motionPrefix": "duel.class",
+      "targetSpacing": 1.5,
+      "approachLead": 0.2,
+      "releaseTail": 0.16
+    },
+    {
+      "motionPrefix": "duel.counter",
+      "targetSpacing": 1.4,
+      "approachLead": 0.16,
+      "releaseTail": 0.14
+    },
+    {
+      "motionPrefix": "duel.blocked",
+      "targetSpacing": 1.5,
+      "approachLead": 0.2,
+      "releaseTail": 0.14
+    }
+  ]
+}

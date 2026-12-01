@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6d73323da8d4866a2dc6a2f85d827ed, type: 3}
+  m_Name: DefaultCombatDirectionSettings
+  m_EditorClassIdentifier:
+  camera:
+    introDuration: 0.28
+    introStartZoom: 0.94
+    engagementFocusBlend: 0.42
+    chainedEngagementZoom: 1.075
+    anticipationZoomBase: 1.035
+    anticipationStrengthScale: 0.035
+    anticipationZoomMin: 1.04
+    anticipationZoomMax: 1.095
+    anticipationZoomPush: 0.025
+    engagementTilt: 0.35
+    anticipationTilt: 0.8
+    anticipationVerticalOffset: -8
+    strikeZoomBase: 1.1
+    strikeStrengthScale: 0.035
+    strikeEndTilt: 0.15
+    strikeVerticalArc: 10
+    impactZoomBase: 1.12
+    impactStrengthScale: 0.055
+    impactZoomMin: 1.15
+    impactZoomMax: 1.22
+    hitImpactTilt: 1.1
+    counterImpactTilt: -1.8
+  actors:
+    attackWindupPose: 0.32
+    defenseWindupPose: 0.55
+    weaponTrailRamp: 1.5
+    chainedHitRetreat: 0.72
+    finalHitRetreat: 0.25
+    counterAttackRewind: 0.7
+    counterDefenseHold: 0.35
+    blockedRecoil: 0.65
+    blockedAttackRewind: 0.45
+    blockedDefenseHold: 0.18
+    hitAttackRewind: 0.35
+  projectile:
+    startOffset: {x: 105, y: 218}
+    impactOffset: {x: 90, y: 218}
+    standardArcHeight: 34
+    burstArcHeight: 90
+    startScale: 0.65
+    endScale: 1.15
+    impactStrengthScale: 0.25
+  impact:
+    flashBaseAlpha: 0.12
+    flashStrengthScale: 0.16
+    blockedFlashScale: 0.86
+    shakeCycles: 8
+    shakeStrength: 8
+    verticalShakeScale: 0.35

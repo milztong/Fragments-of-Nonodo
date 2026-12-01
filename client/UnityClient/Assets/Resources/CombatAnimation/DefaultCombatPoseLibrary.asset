@@ -1,0 +1,394 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64c813ab134b4d90a9e990e780cc96fe, type: 3}
+  m_Name: DefaultCombatPoseLibrary
+  m_EditorClassIdentifier:
+  attackPoses:
+  - id: sword.horizontal
+    family: 1
+    motion: 0
+    advanceArcHeight: 0
+    frontLegTarget: -40
+    backLegTarget: 38
+    torsoTarget: -9
+    weaponArmStart: -105
+    weaponArmEnd: 88
+    weaponForearmStart: -22
+    weaponForearmEnd: 18
+    weaponSocketStart: -12
+    weaponSocketEnd: 28
+    guardArmEnd: 14
+    guardForearmEnd: 18
+  - id: sword.reverse
+    family: 1
+    motion: 1
+    advanceArcHeight: 0
+    frontLegTarget: -40
+    backLegTarget: 38
+    torsoTarget: -9
+    weaponArmStart: 98
+    weaponArmEnd: -104
+    weaponForearmStart: 22
+    weaponForearmEnd: -30
+    weaponSocketStart: 24
+    weaponSocketEnd: -22
+    guardArmEnd: 14
+    guardForearmEnd: 18
+  - id: sword.rising
+    family: 1
+    motion: 2
+    advanceArcHeight: 0
+    frontLegTarget: -40
+    backLegTarget: 38
+    torsoTarget: -9
+    weaponArmStart: 62
+    weaponArmEnd: -132
+    weaponForearmStart: 34
+    weaponForearmEnd: -12
+    weaponSocketStart: 18
+    weaponSocketEnd: -30
+    guardArmEnd: 14
+    guardForearmEnd: 18
+  - id: sword.overhead
+    family: 1
+    motion: 3
+    advanceArcHeight: 0
+    frontLegTarget: -40
+    backLegTarget: 38
+    torsoTarget: -12
+    weaponArmStart: -172
+    weaponArmEnd: 68
+    weaponForearmStart: -42
+    weaponForearmEnd: 26
+    weaponSocketStart: -22
+    weaponSocketEnd: 34
+    guardArmEnd: 14
+    guardForearmEnd: 18
+  - id: sword.thrust
+    family: 1
+    motion: 4
+    advanceArcHeight: 24
+    frontLegTarget: -40
+    backLegTarget: 38
+    torsoTarget: -18
+    weaponArmStart: -52
+    weaponArmEnd: -24
+    weaponForearmStart: -46
+    weaponForearmEnd: -12
+    weaponSocketStart: 2
+    weaponSocketEnd: -54
+    guardArmEnd: 14
+    guardForearmEnd: 18
+  - id: sword.finisher
+    family: 1
+    motion: 5
+    advanceArcHeight: 42
+    frontLegTarget: -62
+    backLegTarget: 52
+    torsoTarget: -18
+    weaponArmStart: -166
+    weaponArmEnd: 126
+    weaponForearmStart: -48
+    weaponForearmEnd: 34
+    weaponSocketStart: -24
+    weaponSocketEnd: 42
+    guardArmEnd: 14
+    guardForearmEnd: 18
+  - id: sword.signature.launcher
+    family: 1
+    motion: 12
+    advanceArcHeight: 26
+    frontLegTarget: -54
+    backLegTarget: 48
+    torsoTarget: -16
+    weaponArmStart: 72
+    weaponArmEnd: -150
+    weaponForearmStart: 38
+    weaponForearmEnd: -18
+    weaponSocketStart: 20
+    weaponSocketEnd: -36
+    guardArmEnd: 10
+    guardForearmEnd: 14
+  - id: sword.signature.aerial
+    family: 1
+    motion: 13
+    advanceArcHeight: 58
+    frontLegTarget: -72
+    backLegTarget: 64
+    torsoTarget: -28
+    weaponArmStart: 132
+    weaponArmEnd: -136
+    weaponForearmStart: 28
+    weaponForearmEnd: -42
+    weaponSocketStart: 34
+    weaponSocketEnd: -38
+    guardArmEnd: -18
+    guardForearmEnd: 8
+  - id: sword.signature.ground-finisher
+    family: 1
+    motion: 14
+    advanceArcHeight: 76
+    frontLegTarget: -76
+    backLegTarget: 68
+    torsoTarget: -30
+    weaponArmStart: -188
+    weaponArmEnd: 148
+    weaponForearmStart: -58
+    weaponForearmEnd: 46
+    weaponSocketStart: -34
+    weaponSocketEnd: 58
+    guardArmEnd: -12
+    guardForearmEnd: 6
+  - id: greatsword.horizontal
+    family: 2
+    motion: 0
+    advanceArcHeight: 4
+    frontLegTarget: -48
+    backLegTarget: 44
+    torsoTarget: -13
+    weaponArmStart: -125
+    weaponArmEnd: 100
+    weaponForearmStart: -35
+    weaponForearmEnd: 24
+    weaponSocketStart: -18
+    weaponSocketEnd: 36
+    guardArmEnd: 8
+    guardForearmEnd: 12
+  - id: greatsword.reverse
+    family: 2
+    motion: 1
+    advanceArcHeight: 6
+    frontLegTarget: -50
+    backLegTarget: 46
+    torsoTarget: -14
+    weaponArmStart: 112
+    weaponArmEnd: -120
+    weaponForearmStart: 30
+    weaponForearmEnd: -38
+    weaponSocketStart: 28
+    weaponSocketEnd: -30
+    guardArmEnd: 8
+    guardForearmEnd: 12
+  - id: greatsword.rising
+    family: 2
+    motion: 2
+    advanceArcHeight: 12
+    frontLegTarget: -54
+    backLegTarget: 48
+    torsoTarget: -16
+    weaponArmStart: 76
+    weaponArmEnd: -148
+    weaponForearmStart: 42
+    weaponForearmEnd: -18
+    weaponSocketStart: 24
+    weaponSocketEnd: -38
+    guardArmEnd: 6
+    guardForearmEnd: 10
+  - id: greatsword.overhead
+    family: 2
+    motion: 3
+    advanceArcHeight: 8
+    frontLegTarget: -56
+    backLegTarget: 50
+    torsoTarget: -20
+    weaponArmStart: -188
+    weaponArmEnd: 78
+    weaponForearmStart: -52
+    weaponForearmEnd: 34
+    weaponSocketStart: -28
+    weaponSocketEnd: 42
+    guardArmEnd: 4
+    guardForearmEnd: 8
+  - id: greatsword.thrust
+    family: 2
+    motion: 4
+    advanceArcHeight: 18
+    frontLegTarget: -50
+    backLegTarget: 46
+    torsoTarget: -22
+    weaponArmStart: -64
+    weaponArmEnd: -20
+    weaponForearmStart: -58
+    weaponForearmEnd: -8
+    weaponSocketStart: 8
+    weaponSocketEnd: -62
+    guardArmEnd: 6
+    guardForearmEnd: 10
+  - id: greatsword.finisher
+    family: 2
+    motion: 5
+    advanceArcHeight: 34
+    frontLegTarget: -68
+    backLegTarget: 58
+    torsoTarget: -24
+    weaponArmStart: -184
+    weaponArmEnd: 142
+    weaponForearmStart: -58
+    weaponForearmEnd: 42
+    weaponSocketStart: -32
+    weaponSocketEnd: 52
+    guardArmEnd: 2
+    guardForearmEnd: 6
+  - id: staff.bolt
+    family: 3
+    motion: 6
+    advanceArcHeight: 0
+    frontLegTarget: -18
+    backLegTarget: 21
+    torsoTarget: -5
+    weaponArmStart: -24
+    weaponArmEnd: -58
+    weaponForearmStart: -34
+    weaponForearmEnd: -12
+    weaponSocketStart: -18
+    weaponSocketEnd: -4
+    guardArmEnd: -72
+    guardForearmEnd: 12
+  - id: staff.burst
+    family: 3
+    motion: 7
+    advanceArcHeight: 0
+    frontLegTarget: -18
+    backLegTarget: 21
+    torsoTarget: -5
+    weaponArmStart: -42
+    weaponArmEnd: -148
+    weaponForearmStart: -28
+    weaponForearmEnd: 22
+    weaponSocketStart: -12
+    weaponSocketEnd: 28
+    guardArmEnd: -128
+    guardForearmEnd: 38
+  - id: staff.void-lance
+    family: 3
+    motion: 8
+    advanceArcHeight: 0
+    frontLegTarget: -18
+    backLegTarget: 21
+    torsoTarget: -5
+    weaponArmStart: -18
+    weaponArmEnd: -76
+    weaponForearmStart: -48
+    weaponForearmEnd: -8
+    weaponSocketStart: 12
+    weaponSocketEnd: -18
+    guardArmEnd: -86
+    guardForearmEnd: -18
+  - id: staff.chain-pulse
+    family: 3
+    motion: 9
+    advanceArcHeight: 0
+    frontLegTarget: -18
+    backLegTarget: 21
+    torsoTarget: -5
+    weaponArmStart: -62
+    weaponArmEnd: -22
+    weaponForearmStart: -12
+    weaponForearmEnd: -46
+    weaponSocketStart: -6
+    weaponSocketEnd: 20
+    guardArmEnd: -58
+    guardForearmEnd: 28
+  - id: staff.shadow-lance
+    family: 3
+    motion: 10
+    advanceArcHeight: 0
+    frontLegTarget: -18
+    backLegTarget: 21
+    torsoTarget: -5
+    weaponArmStart: -22
+    weaponArmEnd: -94
+    weaponForearmStart: -42
+    weaponForearmEnd: 4
+    weaponSocketStart: 8
+    weaponSocketEnd: -24
+    guardArmEnd: -102
+    guardForearmEnd: -8
+  - id: staff.finisher
+    family: 3
+    motion: 11
+    advanceArcHeight: 0
+    frontLegTarget: -18
+    backLegTarget: 21
+    torsoTarget: -5
+    weaponArmStart: -36
+    weaponArmEnd: -168
+    weaponForearmStart: -26
+    weaponForearmEnd: 34
+    weaponSocketStart: -14
+    weaponSocketEnd: 38
+    guardArmEnd: -154
+    guardForearmEnd: 44
+  defensePoses:
+  - family: 1
+    defenseType: 0
+    weaponArmTarget: -78
+    weaponForearmTarget: -16
+    guardArmTarget: 72
+    dodgeDistance: 0
+    dodgeTorsoAngle: 0
+  - family: 1
+    defenseType: 1
+    weaponArmTarget: -112
+    weaponForearmTarget: 32
+    guardArmTarget: 72
+    dodgeDistance: 0
+    dodgeTorsoAngle: 0
+  - family: 1
+    defenseType: 2
+    weaponArmTarget: 0
+    weaponForearmTarget: 0
+    guardArmTarget: 0
+    dodgeDistance: 80
+    dodgeTorsoAngle: 18
+  - family: 2
+    defenseType: 0
+    weaponArmTarget: -86
+    weaponForearmTarget: -8
+    guardArmTarget: 78
+    dodgeDistance: 0
+    dodgeTorsoAngle: 0
+  - family: 2
+    defenseType: 1
+    weaponArmTarget: -126
+    weaponForearmTarget: 40
+    guardArmTarget: 80
+    dodgeDistance: 0
+    dodgeTorsoAngle: 0
+  - family: 2
+    defenseType: 2
+    weaponArmTarget: 0
+    weaponForearmTarget: 0
+    guardArmTarget: 0
+    dodgeDistance: 68
+    dodgeTorsoAngle: 14
+  - family: 3
+    defenseType: 0
+    weaponArmTarget: -64
+    weaponForearmTarget: -30
+    guardArmTarget: 66
+    dodgeDistance: 0
+    dodgeTorsoAngle: 0
+  - family: 3
+    defenseType: 1
+    weaponArmTarget: -92
+    weaponForearmTarget: 20
+    guardArmTarget: 68
+    dodgeDistance: 0
+    dodgeTorsoAngle: 0
+  - family: 3
+    defenseType: 2
+    weaponArmTarget: 0
+    weaponForearmTarget: 0
+    guardArmTarget: 0
+    dodgeDistance: 92
+    dodgeTorsoAngle: 22

@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82d74ae8429b4f8ea6aa56bf7aa194f1, type: 3}
+  m_Name: DefaultCombatEffectVfxSettings
+  m_EditorClassIdentifier:
+  pools:
+    shieldSegments: 6
+    criticalRays: 8
+    statusParticles: 10
+    recoveryParticles: 8
+    lifeStealNodes: 8
+  timing:
+    recoveryDuration: 0.48
+    statusDuration: 0.52
+    previewRecoveryShare: 0.52
+  shield:
+    color: {r: 0.25, g: 0.9, b: 1, a: 1}
+    appearSpeed: 2.2
+    formingStartRadius: 78
+    formedRadius: 100
+    brokenRadius: 185
+    verticalScale: 1.12
+    angleOffset: 30
+    rotationOffset: 90
+    breakRotation: 22
+    startWidth: 62
+    endWidth: 88
+    height: 13
+    brokenHeight: 5
+    alpha: 0.9
+  bonus:
+    glowColor: {r: 1, g: 0.62, b: 0.12, a: 1}
+    coreColor: {r: 1, g: 1, b: 1, a: 1}
+    glowAlpha: 0.34
+    coreAlpha: 0.82
+    glowStartSize: 90
+    glowEndSize: 330
+    coreStartSize: 28
+    coreEndSize: 128
+  critical:
+    burst:
+      glowColor: {r: 1, g: 0.86, b: 0.28, a: 1}
+      coreColor: {r: 1, g: 1, b: 1, a: 1}
+      glowAlpha: 0.58
+      coreAlpha: 1
+      glowStartSize: 145
+      glowEndSize: 440
+      coreStartSize: 48
+      coreEndSize: 168
+    mirroredAngleOffset: 22.5
+    rayStartRadius: 42
+    rayEndRadius: 190
+    rayStartLength: 126
+    rayEndLength: 42
+    rayStartThickness: 15
+    rayEndThickness: 4
+    primaryAlpha: 0.95
+    secondaryAlpha: 0.72
+  bleed:
+    burst:
+      glowColor: {r: 0.88, g: 0.06, b: 0.13, a: 1}
+      coreColor: {r: 1, g: 0.32, b: 0.28, a: 1}
+      glowAlpha: 0.34
+      coreAlpha: 0.82
+      glowStartSize: 85
+      glowEndSize: 280
+      coreStartSize: 24
+      coreEndSize: 92
+    accentColor: {r: 1, g: 0.24, b: 0.2, a: 1}
+    spawnSpeed: 1.4
+    spawnDelay: 0.035
+    spread: 15
+    forwardTravel: 52
+    forwardTravelPerParticle: 3
+    startHeight: 16
+    heightVariation: 10
+    endHeight: -145
+    fallPerParticle: 3
+    startRotation: -18
+    rotationPerParticle: 7
+    baseWidth: 12
+    widthVariation: 4
+    startLength: 42
+    endLength: 15
+    alpha: 0.9
+  poison:
+    burst:
+      glowColor: {r: 0.34, g: 0.95, b: 0.18, a: 1}
+      coreColor: {r: 0.55, g: 0.2, b: 0.82, a: 1}
+      glowAlpha: 0.28
+      coreAlpha: 0.72
+      glowStartSize: 95
+      glowEndSize: 310
+      coreStartSize: 30
+      coreEndSize: 105
+    spawnSpeed: 1.35
+    spawnDelay: 0.03
+    angleStep: 2.17
+    rotationTurns: 1.4
+    startRadius: 22
+    radiusPerParticle: 8
+    radialTravel: 32
+    startHeight: -18
+    endHeight: 128
+    heightPerParticle: 4
+    waveHeight: 18
+    baseSize: 13
+    sizeVariation: 5
+    endSize: 30
+    alpha: 0.82
+  healing:
+    color: {r: 0.3, g: 1, b: 0.5, a: 1}
+    glowAlpha: 0.24
+    glowStartSize: 110
+    glowEndSize: 230
+    spawnSpeed: 1.35
+    spawnDelay: 0.055
+    horizontalPhase: 2.41
+    horizontalSpread: 34
+    spreadPerParticle: 4
+    waveAmplitude: 14
+    startHeight: -70
+    endHeight: 155
+    particleAlpha: 0.85
+    particleSize: 13
+    sizeVariation: 5
+  lifeSteal:
+    color: {r: 0.94, g: 0.14, b: 0.38, a: 1}
+    alternateColor: {r: 0.58, g: 0.16, b: 0.92, a: 1}
+    glowAlpha: 0.28
+    glowStartSize: 90
+    glowEndSize: 205
+    spawnSpeed: 1.45
+    spawnDelay: 0.075
+    arcHeight: 55
+    arcHeightPerNode: 7
+    alpha: 0.9
+    startSize: 24
+    endSize: 10

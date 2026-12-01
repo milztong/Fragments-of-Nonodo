@@ -1,0 +1,2340 @@
+fileFormatVersion: 2
+guid: 6de2a21e2ab264449ad8d8408d772133
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 430602006876545964
+    second: swordsman-body-sheet-v2_0
+  - first:
+      213: 2127091246797442618
+    second: swordsman-body-sheet-v2_1
+  - first:
+      213: 571241562538842715
+    second: swordsman-body-sheet-v2_2
+  - first:
+      213: -1103835780918552901
+    second: swordsman-body-sheet-v2_3
+  - first:
+      213: -1337963370772468919
+    second: swordsman-body-sheet-v2_4
+  - first:
+      213: 20023088914972591
+    second: swordsman-body-sheet-v2_5
+  - first:
+      213: 3233072931335513124
+    second: swordsman-body-sheet-v2_6
+  - first:
+      213: 3106535366092715421
+    second: swordsman-body-sheet-v2_7
+  - first:
+      213: -6967712622296998403
+    second: swordsman-body-sheet-v2_8
+  - first:
+      213: -180859149406145204
+    second: swordsman-body-sheet-v2_9
+  - first:
+      213: -1502342614052569238
+    second: swordsman-body-sheet-v2_10
+  - first:
+      213: 7982833919863972525
+    second: swordsman-body-sheet-v2_11
+  - first:
+      213: -8440376409727072013
+    second: swordsman-body-sheet-v2_12
+  - first:
+      213: 4434690627242800184
+    second: swordsman-body-sheet-v2_13
+  - first:
+      213: -6284490128006622399
+    second: swordsman-body-sheet-v2_14
+  - first:
+      213: -4504848553716306190
+    second: swordsman-body-sheet-v2_15
+  - first:
+      213: -852690037789747872
+    second: swordsman-body-sheet-v2_16
+  - first:
+      213: -9043469101940865933
+    second: swordsman-body-sheet-v2_17
+  - first:
+      213: -1824221641511804534
+    second: swordsman-body-sheet-v2_18
+  - first:
+      213: 6245842137917041003
+    second: swordsman-body-sheet-v2_19
+  - first:
+      213: -8417001216887528183
+    second: swordsman-body-sheet-v2_20
+  - first:
+      213: -3846678537428070494
+    second: swordsman-body-sheet-v2_21
+  - first:
+      213: -6160222899055019463
+    second: swordsman-body-sheet-v2_22
+  - first:
+      213: -4732481541125458346
+    second: swordsman-body-sheet-v2_23
+  - first:
+      213: 8827181319327536498
+    second: swordsman-body-sheet-v2_24
+  - first:
+      213: 3174909336029284641
+    second: swordsman-body-sheet-v2_25
+  - first:
+      213: 8328046282748935421
+    second: swordsman-body-sheet-v2_26
+  - first:
+      213: -5328036207471218666
+    second: swordsman-body-sheet-v2_27
+  - first:
+      213: -897759921438171791
+    second: swordsman-body-sheet-v2_28
+  - first:
+      213: -7286732343703029887
+    second: swordsman-body-sheet-v2_29
+  - first:
+      213: -5402736828899015915
+    second: swordsman-body-sheet-v2_30
+  - first:
+      213: 4591561020313095330
+    second: swordsman-body-sheet-v2_31
+  - first:
+      213: 6667376011786677868
+    second: swordsman-body-sheet-v2_32
+  - first:
+      213: -7903803897574776477
+    second: swordsman-body-sheet-v2_33
+  - first:
+      213: -1235342298420918527
+    second: swordsman-body-sheet-v2_34
+  - first:
+      213: -2956970380923063415
+    second: swordsman-body-sheet-v2_35
+  - first:
+      213: 3890695600526659009
+    second: swordsman-body-sheet-v2_36
+  - first:
+      213: 259841881597825370
+    second: swordsman-body-sheet-v2_37
+  - first:
+      213: 5483714509936967890
+    second: swordsman-body-sheet-v2_38
+  - first:
+      213: -7436876309782889551
+    second: swordsman-body-sheet-v2_39
+  - first:
+      213: 7728886947065632612
+    second: swordsman-body-sheet-v2_40
+  - first:
+      213: -2881687826900959700
+    second: swordsman-body-sheet-v2_41
+  - first:
+      213: -8720116514586901349
+    second: swordsman-body-sheet-v2_42
+  - first:
+      213: 4222635848052390289
+    second: swordsman-body-sheet-v2_43
+  - first:
+      213: -3068272888838128191
+    second: swordsman-body-sheet-v2_44
+  - first:
+      213: -4079262623367108848
+    second: swordsman-body-sheet-v2_45
+  - first:
+      213: -2326971203146862816
+    second: swordsman-body-sheet-v2_46
+  - first:
+      213: 3407020924705964210
+    second: swordsman-body-sheet-v2_47
+  - first:
+      213: -1976513370194145645
+    second: swordsman-body-sheet-v2_48
+  - first:
+      213: -2583956708884783276
+    second: swordsman-body-sheet-v2_49
+  - first:
+      213: 3172930526773977950
+    second: swordsman-body-sheet-v2_50
+  - first:
+      213: -6429604004943678476
+    second: swordsman-body-sheet-v2_51
+  - first:
+      213: 5074036564428006243
+    second: swordsman-body-sheet-v2_52
+  - first:
+      213: 1202166117731700932
+    second: swordsman-body-sheet-v2_53
+  - first:
+      213: -7788107428229574019
+    second: swordsman-body-sheet-v2_54
+  - first:
+      213: 1455996108926204289
+    second: swordsman-body-sheet-v2_55
+  - first:
+      213: 454509133295025738
+    second: swordsman-body-sheet-v2_56
+  - first:
+      213: -8974904199849955126
+    second: swordsman-body-sheet-v2_57
+  - first:
+      213: 400831745495415682
+    second: swordsman-body-sheet-v2_58
+  - first:
+      213: 7169960784099986323
+    second: swordsman-body-sheet-v2_59
+  - first:
+      213: -753123663107519252
+    second: swordsman-body-sheet-v2_60
+  - first:
+      213: -5786894616046675420
+    second: swordsman-body-sheet-v2_61
+  - first:
+      213: 3915027468578732279
+    second: swordsman-body-sheet-v2_62
+  - first:
+      213: -6753308831603121210
+    second: swordsman-body-sheet-v2_63
+  - first:
+      213: -7417921286410842825
+    second: swordsman-body-sheet-v2_64
+  - first:
+      213: -226369407285701686
+    second: swordsman-body-sheet-v2_65
+  - first:
+      213: -1683662852838252327
+    second: swordsman-body-sheet-v2_66
+  - first:
+      213: -4266781170281533946
+    second: swordsman-body-sheet-v2_67
+  - first:
+      213: -6343638626648872295
+    second: swordsman-body-sheet-v2_68
+  - first:
+      213: -8276033252620642930
+    second: swordsman-body-sheet-v2_69
+  - first:
+      213: 1327786198900395853
+    second: swordsman-body-sheet-v2_70
+  - first:
+      213: 94183160538526993
+    second: swordsman-body-sheet-v2_71
+  - first:
+      213: 7132613298001725825
+    second: swordsman-body-sheet-v2_72
+  - first:
+      213: -8987653769055212693
+    second: swordsman-body-sheet-v2_73
+  - first:
+      213: 7805643490457741946
+    second: swordsman-body-sheet-v2_74
+  - first:
+      213: 4055199177542765131
+    second: swordsman-body-sheet-v2_75
+  - first:
+      213: -285959698860182045
+    second: swordsman-body-sheet-v2_76
+  - first:
+      213: -403157751735938912
+    second: swordsman-body-sheet-v2_77
+  - first:
+      213: -6719229390610692428
+    second: swordsman-body-sheet-v2_78
+  - first:
+      213: -602973642046955133
+    second: swordsman-body-sheet-v2_79
+  - first:
+      213: 8268276956382683318
+    second: swordsman-body-sheet-v2_80
+  - first:
+      213: 6496020806577965811
+    second: swordsman-body-sheet-v2_81
+  - first:
+      213: 1311539651955626038
+    second: swordsman-body-sheet-v2_82
+  - first:
+      213: -2581206992007106484
+    second: swordsman-body-sheet-v2_83
+  - first:
+      213: -4673027594659081558
+    second: swordsman-body-sheet-v2_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 926
+        width: 290
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3627b6e3ec9f500800000000000000
+      internalID: 430602006876545964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_1
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 914
+        width: 207
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e443a1832f48d10800000000000000
+      internalID: 2127091246797442618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_2
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 833
+        width: 389
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a1110bc257de700800000000000000
+      internalID: 571241562538842715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_3
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 1149
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6dbf3a4336ea0f0800000000000000
+      internalID: -1103835780918552901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_4
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 896
+        width: 252
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b6f9237699e6de0800000000000000
+      internalID: -1337963370772468919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_5
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1108
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf351ea4e2274000800000000000000
+      internalID: 20023088914972591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_6
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1107
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4242f2593be2edc20800000000000000
+      internalID: 3233072931335513124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_7
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1084
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95f422d471ac1b20800000000000000
+      internalID: 3106535366092715421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_8
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1052
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd5bfa5946bd4f90800000000000000
+      internalID: -6967712622296998403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_9
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 1048
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c457445df857d7df0800000000000000
+      internalID: -180859149406145204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_10
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 1050
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ff67e2a5b962be0800000000000000
+      internalID: -1502342614052569238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_11
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1060
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da26e6eb729b8ce60800000000000000
+      internalID: 7982833919863972525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_12
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 995
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f881a7df52cdda80800000000000000
+      internalID: -8440376409727072013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_13
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 947
+        width: 12
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834bf8521af2b8d30800000000000000
+      internalID: 4434690627242800184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 632
+        width: 288
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14357b5768109c8a0800000000000000
+      internalID: -6284490128006622399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_15
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 919
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2feaeccab109b71c0800000000000000
+      internalID: -4504848553716306190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_16
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 904
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065170aade2aa24f0800000000000000
+      internalID: -852690037789747872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_17
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 914
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374089124c42f7280800000000000000
+      internalID: -9043469101940865933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_18
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 898
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81eb1a05101fa6e0800000000000000
+      internalID: -1824221641511804534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_19
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 900
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6926b12550bda650800000000000000
+      internalID: 6245842137917041003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_20
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 898
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90563690dfdc03b80800000000000000
+      internalID: -8417001216887528183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_21
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 890
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af0b73304add9ac0800000000000000
+      internalID: -3846678537428070494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_22
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 541
+        width: 335
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a399c59ed728aa0800000000000000
+      internalID: -6160222899055019463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_23
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 604
+        width: 285
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656bf13bc19d25eb0800000000000000
+      internalID: -4732481541125458346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_24
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 878
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2755b7a34a2708a70800000000000000
+      internalID: 8827181319327536498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_25
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 590
+        width: 300
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129c810483b8f0c20800000000000000
+      internalID: 3174909336029284641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_26
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 799
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc334468f9239370800000000000000
+      internalID: 8328046282748935421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_27
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 799
+        width: 30
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61032476c430f06b0800000000000000
+      internalID: -5328036207471218666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_28
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 730
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d5815ab148a83f0800000000000000
+      internalID: -897759921438171791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_29
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 679
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1873b384a8350ea90800000000000000
+      internalID: -7286732343703029887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_30
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 633
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513cd82aa7f9505b0800000000000000
+      internalID: -5402736828899015915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_31
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 637
+        width: 16
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2acca4cbb6088bf30800000000000000
+      internalID: 4591561020313095330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_32
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 631
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e618e4827478c50800000000000000
+      internalID: 6667376011786677868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_33
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 628
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36125b63b3c005290800000000000000
+      internalID: -7903803897574776477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_34
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 614
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1074b9689be2bdee0800000000000000
+      internalID: -1235342298420918527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_35
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 609
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983bab1fa1bb6f6d0800000000000000
+      internalID: -2956970380923063415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_36
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 629
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd019ee8078ef530800000000000000
+      internalID: 3890695600526659009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_37
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 622
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51586a80d42b9300800000000000000
+      internalID: 259841881597825370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_38
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 620
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0c276fa411a1c40800000000000000
+      internalID: 5483714509936967890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_39
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 250
+        width: 304
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb7fd40668eac890800000000000000
+      internalID: -7436876309782889551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_40
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 617
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467100d9ab5824b60800000000000000
+      internalID: 7728886947065632612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_41
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 568
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e300470303208d0800000000000000
+      internalID: -2881687826900959700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_42
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 582
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94c70c2b3cebf680800000000000000
+      internalID: -8720116514586901349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_43
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 598
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1993efa6ee0d99a30800000000000000
+      internalID: 4222635848052390289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_44
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 161
+        width: 339
+        height: 444
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd77d2601e4b65d0800000000000000
+      internalID: -3068272888838128191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_45
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 598
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017eca4c14c8367c0800000000000000
+      internalID: -4079262623367108848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_46
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 588
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f2ed10500f4bfd0800000000000000
+      internalID: -2326971203146862816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_47
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 583
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b00c67da7b284f20800000000000000
+      internalID: 3407020924705964210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_48
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 588
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e84c3df830294e0800000000000000
+      internalID: -1976513370194145645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_49
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 250
+        width: 245
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f5feb4011f32cd0800000000000000
+      internalID: -2583956708884783276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_50
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 307
+        width: 244
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e532b51d083880c20800000000000000
+      internalID: 3172930526773977950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_51
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 553
+        width: 60
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f337e6193575c6a0800000000000000
+      internalID: -6429604004943678476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_52
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 539
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36323183f599a6640800000000000000
+      internalID: 5074036564428006243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_53
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 469
+        width: 62
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c09868f6b3fea010800000000000000
+      internalID: 1202166117731700932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_54
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 501
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d729bc3ae851be390800000000000000
+      internalID: -7788107428229574019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_55
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 460
+        width: 30
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189b5e23fbcb43410800000000000000
+      internalID: 1455996108926204289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_56
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 422
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e783d06adbe4600800000000000000
+      internalID: 454509133295025738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_57
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 438
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac038ca6e2cb27380800000000000000
+      internalID: -8974904199849955126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_58
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 375
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b34fc495a009500800000000000000
+      internalID: 400831745495415682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_59
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 378
+        width: 43
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bc2c55851d08360800000000000000
+      internalID: 7169960784099986323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_60
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 329
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec0984c40e5c85f0800000000000000
+      internalID: -753123663107519252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_61
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 329
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42adae9c102d0bfa0800000000000000
+      internalID: -5786894616046675420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_62
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 347
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8388e6db8f45630800000000000000
+      internalID: 3915027468578732279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_63
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 309
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3a9c1f56d6742a0800000000000000
+      internalID: -6753308831603121210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_64
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 313
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d4caf44ef3e0990800000000000000
+      internalID: -7417921286410842825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_65
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 315
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac358b23936cbdcf0800000000000000
+      internalID: -226369407285701686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_66
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 312
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d02e074e8d62a8e0800000000000000
+      internalID: -1683662852838252327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_67
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 308
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e2b0bc12959c4c0800000000000000
+      internalID: -4266781170281533946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_68
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 307
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99aa523774ed6f7a0800000000000000
+      internalID: -6343638626648872295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_69
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 315
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85d934ea9f952d80800000000000000
+      internalID: -8276033252620642930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 284
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fcf13538e3d6210800000000000000
+      internalID: 1327786198900395853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_71
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 274
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115f8b3e51b9e4100800000000000000
+      internalID: 94183160538526993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_72
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 0
+        width: 280
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189ce9b11022cf260800000000000000
+      internalID: 7132613298001725825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_73
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 17
+        width: 241
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b63430480754380800000000000000
+      internalID: -8987653769055212693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_74
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 209
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ae2140667335c60800000000000000
+      internalID: 7805643490457741946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_75
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 232
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a84e6aa26f64830800000000000000
+      internalID: 4055199177542765131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_76
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 232
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e57c514b21180cf0800000000000000
+      internalID: -285959698860182045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_77
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 229
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0955b2922b76af0800000000000000
+      internalID: -403157751735938912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_78
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 194
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b60940287080c2a0800000000000000
+      internalID: -6719229390610692428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_79
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 164
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3812ed0daaec1a7f0800000000000000
+      internalID: -602973642046955133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_80
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 80
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0ecb9a512deb270800000000000000
+      internalID: 8268276956382683318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_81
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 72
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa40a59180862a50800000000000000
+      internalID: 6496020806577965811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_82
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 0
+        width: 300
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63097a75d56833210800000000000000
+      internalID: 1311539651955626038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_83
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 80
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4079a5aae5bd2cd0800000000000000
+      internalID: -2581206992007106484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-body-sheet-v2_84
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 82
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa25fb25922162fb0800000000000000
+      internalID: -4673027594659081558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      swordsman-body-sheet-v2_0: 430602006876545964
+      swordsman-body-sheet-v2_1: 2127091246797442618
+      swordsman-body-sheet-v2_10: -1502342614052569238
+      swordsman-body-sheet-v2_11: 7982833919863972525
+      swordsman-body-sheet-v2_12: -8440376409727072013
+      swordsman-body-sheet-v2_13: 4434690627242800184
+      swordsman-body-sheet-v2_14: -6284490128006622399
+      swordsman-body-sheet-v2_15: -4504848553716306190
+      swordsman-body-sheet-v2_16: -852690037789747872
+      swordsman-body-sheet-v2_17: -9043469101940865933
+      swordsman-body-sheet-v2_18: -1824221641511804534
+      swordsman-body-sheet-v2_19: 6245842137917041003
+      swordsman-body-sheet-v2_2: 571241562538842715
+      swordsman-body-sheet-v2_20: -8417001216887528183
+      swordsman-body-sheet-v2_21: -3846678537428070494
+      swordsman-body-sheet-v2_22: -6160222899055019463
+      swordsman-body-sheet-v2_23: -4732481541125458346
+      swordsman-body-sheet-v2_24: 8827181319327536498
+      swordsman-body-sheet-v2_25: 3174909336029284641
+      swordsman-body-sheet-v2_26: 8328046282748935421
+      swordsman-body-sheet-v2_27: -5328036207471218666
+      swordsman-body-sheet-v2_28: -897759921438171791
+      swordsman-body-sheet-v2_29: -7286732343703029887
+      swordsman-body-sheet-v2_3: -1103835780918552901
+      swordsman-body-sheet-v2_30: -5402736828899015915
+      swordsman-body-sheet-v2_31: 4591561020313095330
+      swordsman-body-sheet-v2_32: 6667376011786677868
+      swordsman-body-sheet-v2_33: -7903803897574776477
+      swordsman-body-sheet-v2_34: -1235342298420918527
+      swordsman-body-sheet-v2_35: -2956970380923063415
+      swordsman-body-sheet-v2_36: 3890695600526659009
+      swordsman-body-sheet-v2_37: 259841881597825370
+      swordsman-body-sheet-v2_38: 5483714509936967890
+      swordsman-body-sheet-v2_39: -7436876309782889551
+      swordsman-body-sheet-v2_4: -1337963370772468919
+      swordsman-body-sheet-v2_40: 7728886947065632612
+      swordsman-body-sheet-v2_41: -2881687826900959700
+      swordsman-body-sheet-v2_42: -8720116514586901349
+      swordsman-body-sheet-v2_43: 4222635848052390289
+      swordsman-body-sheet-v2_44: -3068272888838128191
+      swordsman-body-sheet-v2_45: -4079262623367108848
+      swordsman-body-sheet-v2_46: -2326971203146862816
+      swordsman-body-sheet-v2_47: 3407020924705964210
+      swordsman-body-sheet-v2_48: -1976513370194145645
+      swordsman-body-sheet-v2_49: -2583956708884783276
+      swordsman-body-sheet-v2_5: 20023088914972591
+      swordsman-body-sheet-v2_50: 3172930526773977950
+      swordsman-body-sheet-v2_51: -6429604004943678476
+      swordsman-body-sheet-v2_52: 5074036564428006243
+      swordsman-body-sheet-v2_53: 1202166117731700932
+      swordsman-body-sheet-v2_54: -7788107428229574019
+      swordsman-body-sheet-v2_55: 1455996108926204289
+      swordsman-body-sheet-v2_56: 454509133295025738
+      swordsman-body-sheet-v2_57: -8974904199849955126
+      swordsman-body-sheet-v2_58: 400831745495415682
+      swordsman-body-sheet-v2_59: 7169960784099986323
+      swordsman-body-sheet-v2_6: 3233072931335513124
+      swordsman-body-sheet-v2_60: -753123663107519252
+      swordsman-body-sheet-v2_61: -5786894616046675420
+      swordsman-body-sheet-v2_62: 3915027468578732279
+      swordsman-body-sheet-v2_63: -6753308831603121210
+      swordsman-body-sheet-v2_64: -7417921286410842825
+      swordsman-body-sheet-v2_65: -226369407285701686
+      swordsman-body-sheet-v2_66: -1683662852838252327
+      swordsman-body-sheet-v2_67: -4266781170281533946
+      swordsman-body-sheet-v2_68: -6343638626648872295
+      swordsman-body-sheet-v2_69: -8276033252620642930
+      swordsman-body-sheet-v2_7: 3106535366092715421
+      swordsman-body-sheet-v2_70: 1327786198900395853
+      swordsman-body-sheet-v2_71: 94183160538526993
+      swordsman-body-sheet-v2_72: 7132613298001725825
+      swordsman-body-sheet-v2_73: -8987653769055212693
+      swordsman-body-sheet-v2_74: 7805643490457741946
+      swordsman-body-sheet-v2_75: 4055199177542765131
+      swordsman-body-sheet-v2_76: -285959698860182045
+      swordsman-body-sheet-v2_77: -403157751735938912
+      swordsman-body-sheet-v2_78: -6719229390610692428
+      swordsman-body-sheet-v2_79: -602973642046955133
+      swordsman-body-sheet-v2_8: -6967712622296998403
+      swordsman-body-sheet-v2_80: 8268276956382683318
+      swordsman-body-sheet-v2_81: 6496020806577965811
+      swordsman-body-sheet-v2_82: 1311539651955626038
+      swordsman-body-sheet-v2_83: -2581206992007106484
+      swordsman-body-sheet-v2_84: -4673027594659081558
+      swordsman-body-sheet-v2_9: -180859149406145204
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

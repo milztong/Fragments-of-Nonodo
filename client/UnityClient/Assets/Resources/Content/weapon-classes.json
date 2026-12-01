@@ -1,0 +1,45 @@
+{
+  "formatVersion": 1,
+  "catalogVersion": 1,
+  "classes": [
+    {
+      "id": "weapon.one-handed-sword",
+      "displayName": "One-handed sword",
+      "rigProfile": "Blade",
+      "animationProfileId": "animation.sword-one-handed",
+      "generationShapeDescription": "Exactly one complete medieval arming sword. Blade points straight upward. Crossguard above a visible leather grip and pommel at bottom.",
+      "compatibleCharacterIds": [
+        "Rain", "Lasswell", "Charlotte", "Lightning", "Jake", "Cloud",
+        "Zidane", "Akstar", "Tidus", "Tifa", "Elena", "Raegen", "Cecil",
+        "Aileen", "Rikku", "Balthier", "Sephiroth", "Noctis", "Squall",
+        "Firion", "OnionKnight", "Kain", "Bartz", "Sora", "Lid", "Ramza",
+        "Fryevia"
+      ]
+    },
+    {
+      "id": "weapon.greatsword",
+      "displayName": "Greatsword",
+      "rigProfile": "HeavyBlade",
+      "animationProfileId": "animation.sword-greatsword",
+      "generationShapeDescription": "Exactly one complete two-handed greatsword. Long blade points straight upward. Wide crossguard above a long leather grip and pommel at bottom.",
+      "compatibleCharacterIds": [
+        "Rain", "Lasswell", "Charlotte", "Lightning", "Jake", "Cloud",
+        "Zidane", "Akstar", "Tidus", "Tifa", "Elena", "Raegen", "Cecil",
+        "Aileen", "Rikku", "Balthier", "Sephiroth", "Noctis", "Squall",
+        "Firion", "OnionKnight", "Kain", "Bartz", "Sora", "Lid", "Ramza",
+        "Fryevia"
+      ]
+    },
+    {
+      "id": "weapon.staff",
+      "displayName": "Staff",
+      "rigProfile": "FocusStaff",
+      "animationProfileId": "animation.staff-casting",
+      "generationShapeDescription": "Exactly one complete magic staff. Ornamental head at top. Long straight shaft ends in a small grip at bottom.",
+      "compatibleCharacterIds": [
+        "Fina", "Sakura", "Nichol", "Terra", "Physalis", "Shantotto",
+        "Yuna", "Aerith", "Rydia", "Vivi", "Lunafreya", "Sol", "Ace"
+      ]
+    }
+  ]
+}

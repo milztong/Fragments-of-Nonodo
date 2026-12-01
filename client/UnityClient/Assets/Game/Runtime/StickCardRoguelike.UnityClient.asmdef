@@ -1,0 +1,22 @@
+{
+  "name": "StickCardRoguelike.UnityClient",
+  "rootNamespace": "StickCardRoguelike.UnityClient",
+  "references": [
+    "Unity.ugui",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Game.Domain.dll",
+    "Game.Application.dll",
+    "Game.Content.dll",
+    "Game.Generation.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

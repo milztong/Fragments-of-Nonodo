@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="24" result="Passed" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-08 12:26:11Z" end-time="2026-11-08 12:26:35Z" duration="23,7443198">
+  <test-suite type="TestSuite" id="1034" name="UnityClient" fullname="UnityClient" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-11-08 12:26:11Z" end-time="2026-11-08 12:26:35Z" duration="23.744320" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1027" name="StickCardRoguelike.UnityClient.PlayModeTests.dll" fullname="D:/Coding Projects/stick-card-roguelike/client/UnityClient/Library/ScriptAssemblies/StickCardRoguelike.UnityClient.PlayModeTests.dll" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-11-08 12:26:11Z" end-time="2026-11-08 12:26:35Z" duration="23.737119" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="29784" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1028" name="StickCardRoguelike" fullname="StickCardRoguelike" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-11-08 12:26:11Z" end-time="2026-11-08 12:26:35Z" duration="23.736551" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1029" name="UnityClient" fullname="StickCardRoguelike.UnityClient" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-11-08 12:26:11Z" end-time="2026-11-08 12:26:35Z" duration="23.736296" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1030" name="PlayModeTests" fullname="StickCardRoguelike.UnityClient.PlayModeTests" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-11-08 12:26:11Z" end-time="2026-11-08 12:26:35Z" duration="23.736007" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="BattleScreenSmokeTests" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-11-08 12:26:11Z" end-time="2026-11-08 12:26:33Z" duration="22.048612" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1006" name="BattleScreen_AppliesConfiguredWeaponLoadoutToCombatRig" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests.BattleScreen_AppliesConfiguredWeaponLoadoutToCombatRig" methodname="BattleScreen_AppliesConfiguredWeaponLoadoutToCombatRig" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" seed="2130880056" result="Passed" start-time="2026-11-08 12:26:11Z" end-time="2026-11-08 12:26:12Z" duration="0.298670" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="BattleScreen_ContinueRestoresSavedMatchAndUnlocksPlanning" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests.BattleScreen_ContinueRestoresSavedMatchAndUnlocksPlanning" methodname="BattleScreen_ContinueRestoresSavedMatchAndUnlocksPlanning" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" seed="1383279099" result="Passed" start-time="2026-11-08 12:26:12Z" end-time="2026-11-08 12:26:12Z" duration="0.082126" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="BattleScreen_CreatesMobileCanvasAndTouchControls" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests.BattleScreen_CreatesMobileCanvasAndTouchControls" methodname="BattleScreen_CreatesMobileCanvasAndTouchControls" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" seed="1998608429" result="Passed" start-time="2026-11-08 12:26:12Z" end-time="2026-11-08 12:26:12Z" duration="0.059472" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1005" name="BattleScreen_PlanningLayoutFitsSmallLandscapeReference" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests.BattleScreen_PlanningLayoutFitsSmallLandscapeReference" methodname="BattleScreen_PlanningLayoutFitsSmallLandscapeReference" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" seed="1175733871" result="Passed" start-time="2026-11-08 12:26:12Z" end-time="2026-11-08 12:26:12Z" duration="0.034809" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1002" name="BattleScreen_ShowsEncounterIdentity" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests.BattleScreen_ShowsEncounterIdentity" methodname="BattleScreen_ShowsEncounterIdentity" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" seed="1236222864" result="Passed" start-time="2026-11-08 12:26:12Z" end-time="2026-11-08 12:26:12Z" duration="0.024230" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1011" name="CombatAnimationDirector_ControlsFitSafeAreaAndProjectedSmallLandscape" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests.CombatAnimationDirector_ControlsFitSafeAreaAndProjectedSmallLandscape" methodname="CombatAnimationDirector_ControlsFitSafeAreaAndProjectedSmallLandscape" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" seed="1809534626" result="Passed" start-time="2026-11-08 12:26:12Z" end-time="2026-11-08 12:26:12Z" duration="0.236638" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1003" name="CombatAnimationDirector_PlaysBossPhaseTransformationOnCombatStage" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests.CombatAnimationDirector_PlaysBossPhaseTransformationOnCombatStage" methodname="CombatAnimationDirector_PlaysBossPhaseTransformationOnCombatStage" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" seed="1219175736" result="Passed" start-time="2026-11-08 12:26:12Z" end-time="2026-11-08 12:26:14Z" duration="2.013744" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1012" name="CombatAnimationDirector_PlaysCompleteComboWithoutResettingTheScreen" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests.CombatAnimationDirector_PlaysCompleteComboWithoutResettingTheScreen" methodname="CombatAnimationDirector_PlaysCompleteComboWithoutResettingTheScreen" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" seed="551009393" result="Passed" start-time="2026-11-08 12:26:14Z" end-time="2026-11-08 12:26:21Z" duration="6.573315" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1009" name="CombatAnimationDirector_PlaysCounterSequenceAndClosesOverlay" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests.CombatAnimationDirector_PlaysCounterSequenceAndClosesOverlay" methodname="CombatAnimationDirector_PlaysCounterSequenceAndClosesOverlay" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" seed="1975025774" result="Passed" start-time="2026-11-08 12:26:21Z" end-time="2026-11-08 12:26:23Z" duration="2.440692" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1013" name="CombatAnimationDirector_PlaysDarkMageProjectileCombo" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests.CombatAnimationDirector_PlaysDarkMageProjectileCombo" methodname="CombatAnimationDirector_PlaysDarkMageProjectileCombo" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" seed="1184995988" result="Passed" start-time="2026-11-08 12:26:23Z" end-time="2026-11-08 12:26:32Z" duration="8.453790" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1014" name="CombatAnimationDirector_PlaysHealingAndShieldCardEffects" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests.CombatAnimationDirector_PlaysHealingAndShieldCardEffects" methodname="CombatAnimationDirector_PlaysHealingAndShieldCardEffects" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" seed="1186696188" result="Passed" start-time="2026-11-08 12:26:32Z" end-time="2026-11-08 12:26:33Z" duration="1.391487" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1010" name="CombatAnimationDirector_TapControlsPauseAndChangePresentationSpeed" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests.CombatAnimationDirector_TapControlsPauseAndChangePresentationSpeed" methodname="CombatAnimationDirector_TapControlsPauseAndChangePresentationSpeed" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" seed="177576042" result="Passed" start-time="2026-11-08 12:26:33Z" end-time="2026-11-08 12:26:33Z" duration="0.376745" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1008" name="CombatAnimationLab_OpensPreviewAndCanCloseWithoutChangingTheMatch" fullname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests.CombatAnimationLab_OpensPreviewAndCanCloseWithoutChangingTheMatch" methodname="CombatAnimationLab_OpensPreviewAndCanCloseWithoutChangingTheMatch" classname="StickCardRoguelike.UnityClient.PlayModeTests.BattleScreenSmokeTests" runstate="Runnable" seed="1182993553" result="Passed" start-time="2026-11-08 12:26:33Z" end-time="2026-11-08 12:26:33Z" duration="0.046810" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1015" name="CampaignScreenSmokeTests" fullname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests" classname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-11-08 12:26:33Z" end-time="2026-11-08 12:26:35Z" duration="1.685069" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1020" name="CampaignScreen_DistinguishesChosenAndAbandonedRoutes" fullname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests.CampaignScreen_DistinguishesChosenAndAbandonedRoutes" methodname="CampaignScreen_DistinguishesChosenAndAbandonedRoutes" classname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests" runstate="Runnable" seed="905933991" result="Passed" start-time="2026-11-08 12:26:33Z" end-time="2026-11-08 12:26:34Z" duration="1.052271" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1022" name="CampaignScreen_FailedGenerationStartsValidatedFallback" fullname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests.CampaignScreen_FailedGenerationStartsValidatedFallback" methodname="CampaignScreen_FailedGenerationStartsValidatedFallback" classname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests" runstate="Runnable" seed="1358331224" result="Passed" start-time="2026-11-08 12:26:34Z" end-time="2026-11-08 12:26:34Z" duration="0.054472" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Campaign AI used the validated fallback: ProviderFailure.
+]]></output>
+              </test-case>
+              <test-case id="1023" name="CampaignScreen_ForwardsSelectedGenerationOptions" fullname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests.CampaignScreen_ForwardsSelectedGenerationOptions" methodname="CampaignScreen_ForwardsSelectedGenerationOptions" classname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests" runstate="Runnable" seed="2137116157" result="Passed" start-time="2026-11-08 12:26:34Z" end-time="2026-11-08 12:26:34Z" duration="0.023366" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Campaign AI used the validated fallback: ProviderFailure.
+]]></output>
+              </test-case>
+              <test-case id="1021" name="CampaignScreen_GeneratedRunPersistsAndCanContinue" fullname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests.CampaignScreen_GeneratedRunPersistsAndCanContinue" methodname="CampaignScreen_GeneratedRunPersistsAndCanContinue" classname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests" runstate="Runnable" seed="1614803650" result="Passed" start-time="2026-11-08 12:26:34Z" end-time="2026-11-08 12:26:35Z" duration="0.057255" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1016" name="CampaignScreen_HidesIncompatibleOldSave" fullname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests.CampaignScreen_HidesIncompatibleOldSave" methodname="CampaignScreen_HidesIncompatibleOldSave" classname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests" runstate="Runnable" seed="199446601" result="Passed" start-time="2026-11-08 12:26:35Z" end-time="2026-11-08 12:26:35Z" duration="0.011162" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1025" name="CampaignScreen_OpensWeaponForgeAndReturnsWithoutChangingRun" fullname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests.CampaignScreen_OpensWeaponForgeAndReturnsWithoutChangingRun" methodname="CampaignScreen_OpensWeaponForgeAndReturnsWithoutChangingRun" classname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests" runstate="Runnable" seed="93472383" result="Passed" start-time="2026-11-08 12:26:35Z" end-time="2026-11-08 12:26:35Z" duration="0.022495" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1024" name="CampaignScreen_RejectsEmptyThemeBeforeGeneration" fullname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests.CampaignScreen_RejectsEmptyThemeBeforeGeneration" methodname="CampaignScreen_RejectsEmptyThemeBeforeGeneration" classname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests" runstate="Runnable" seed="1586214226" result="Passed" start-time="2026-11-08 12:26:35Z" end-time="2026-11-08 12:26:35Z" duration="0.014869" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1018" name="CampaignScreen_ShowsEliteVictoryRewardBeforeReturningToRoute" fullname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests.CampaignScreen_ShowsEliteVictoryRewardBeforeReturningToRoute" methodname="CampaignScreen_ShowsEliteVictoryRewardBeforeReturningToRoute" classname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests" runstate="Runnable" seed="1355955096" result="Passed" start-time="2026-11-08 12:26:35Z" end-time="2026-11-08 12:26:35Z" duration="0.007919" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1019" name="CampaignScreen_ShowsTheFinishedRunSummary" fullname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests.CampaignScreen_ShowsTheFinishedRunSummary" methodname="CampaignScreen_ShowsTheFinishedRunSummary" classname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests" runstate="Runnable" seed="1540560248" result="Passed" start-time="2026-11-08 12:26:35Z" end-time="2026-11-08 12:26:35Z" duration="0.010262" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1017" name="CampaignScreen_StartsRunAndLaunchesFirstBattle" fullname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests.CampaignScreen_StartsRunAndLaunchesFirstBattle" methodname="CampaignScreen_StartsRunAndLaunchesFirstBattle" classname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests" runstate="Runnable" seed="1915914136" result="Passed" start-time="2026-11-08 12:26:35Z" end-time="2026-11-08 12:26:35Z" duration="0.092368" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1026" name="CampaignScreen_WeaponRewardCanBeEquippedAndUsed" fullname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests.CampaignScreen_WeaponRewardCanBeEquippedAndUsed" methodname="CampaignScreen_WeaponRewardCanBeEquippedAndUsed" classname="StickCardRoguelike.UnityClient.PlayModeTests.CampaignScreenSmokeTests" runstate="Runnable" seed="1053855439" result="Passed" start-time="2026-11-08 12:26:35Z" end-time="2026-11-08 12:26:35Z" duration="0.334731" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/hoang/AppData/LocalLow/DefaultCompany/UnityClient\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

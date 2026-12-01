@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stick-card-roguelike.local/schemas/weapon-generation-request.schema.json",
+  "title": "Weapon Generation Request",
+  "description": "Provider-neutral and presentation-only input for generating one weapon image.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "formatVersion",
+    "requestId",
+    "weaponClassId",
+    "rigProfile",
+    "shapeDescription",
+    "theme",
+    "material",
+    "rarity",
+    "colorPalette",
+    "canvas",
+    "allowedBounds",
+    "gripArea",
+    "outlineStyle",
+    "lightDirection"
+  ],
+  "properties": {
+    "formatVersion": {
+      "const": 2
+    },
+    "requestId": {
+      "$ref": "#/$defs/text"
+    },
+    "weaponClassId": {
+      "$ref": "#/$defs/weaponClassId"
+    },
+    "rigProfile": {
+      "enum": [
+        "Blade",
+        "HeavyBlade",
+        "FocusStaff"
+      ]
+    },
+    "shapeDescription": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 240,
+      "pattern": "^[^\\x00-\\x1F\\x7F]+$"
+    },
+    "theme": {
+      "$ref": "#/$defs/text"
+    },
+    "material": {
+      "$ref": "#/$defs/text"
+    },
+    "rarity": {
+      "enum": [
+        "Common",
+        "Rare",
+        "Epic",
+        "Legendary"
+      ]
+    },
+    "colorPalette": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 6,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^#?[0-9A-Fa-f]{6}$"
+      }
+    },
+    "canvas": {
+      "$ref": "#/$defs/canvas"
+    },
+    "allowedBounds": {
+      "$ref": "#/$defs/area"
+    },
+    "gripArea": {
+      "$ref": "#/$defs/area"
+    },
+    "outlineStyle": {
+      "enum": [
+        "Clean",
+        "Ink",
+        "Energy"
+      ]
+    },
+    "lightDirection": {
+      "enum": [
+        "UpperLeft",
+        "UpperRight",
+        "Front"
+      ]
+    },
+    "variationSeed": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    }
+  },
+  "$defs": {
+    "weaponClassId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^[^\\x00-\\x1F\\x7F]+$"
+    },
+    "canvas": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "width",
+        "height",
+        "orientation"
+      ],
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 256,
+          "maximum": 2048
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 256,
+          "maximum": 2048
+        },
+        "orientation": {
+          "const": "Portrait"
+        }
+      }
+    },
+    "area": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "x": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "y": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        }
+      }
+    }
+  }
+}

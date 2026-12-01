@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b7ea70e6b18453ba0b9171654416b98, type: 3}
+  m_Name: DefaultCombatAudioSettings
+  m_EditorClassIdentifier:
+  routing:
+    bladeAnticipation: 0
+    bladeStrike: 1
+    magicAnticipation: 2
+    magicStrike: 3
+    regularImpact: 4
+    counterImpact: 5
+    finisherImpact: 6
+    phaseTransition: 7
+  tuning:
+    lightAttackPitch: 1.08
+    heavyAttackPitch: 0.88
+    classAttackPitch: 0.98
+    evenComboPitchOffset: 0.06
+    oddComboPitchOffset: -0.03
+    impactVolumeBase: 0.34
+    impactStrengthVolumeScale: 0.16
+    impactVolumeRange: {x: 0.42, y: 0.62}
+  mix:
+    sourceCount: 3
+    masterVolume: 1
+    anticipationVolume: 0.2
+    strikeVolume: 0.32
+    phaseTransitionVolume: 0.58
+    anticipationPitchScale: 0.94
+    phaseTransitionPitch: 0.84
+    playbackSpeedPitchInfluence: 0.35
+    pitchRange: {x: 0.55, y: 1.8}
+  sounds:
+  - sound: 0
+    enabled: 1
+    volumeScale: 1
+    pitchOffset: 0
+    clips: []
+  - sound: 1
+    enabled: 1
+    volumeScale: 1
+    pitchOffset: 0
+    clips: []
+  - sound: 2
+    enabled: 1
+    volumeScale: 1
+    pitchOffset: 0
+    clips: []
+  - sound: 3
+    enabled: 1
+    volumeScale: 1
+    pitchOffset: 0
+    clips: []
+  - sound: 4
+    enabled: 1
+    volumeScale: 1
+    pitchOffset: 0
+    clips: []
+  - sound: 5
+    enabled: 1
+    volumeScale: 1
+    pitchOffset: 0
+    clips: []
+  - sound: 6
+    enabled: 1
+    volumeScale: 1
+    pitchOffset: 0
+    clips: []
+  - sound: 7
+    enabled: 1
+    volumeScale: 1
+    pitchOffset: 0
+    clips: []

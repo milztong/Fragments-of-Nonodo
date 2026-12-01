@@ -1,0 +1,611 @@
+{
+  "$schema": "../../../../../docs/schemas/game-content.schema.json",
+  "version": "prototype-0.8",
+  "cards": [
+    {
+      "id": "core.attack.light.standard",
+      "displayName": "Leichte Karte",
+      "playArea": "Attack",
+      "attackType": "Light",
+      "tags": ["precision"],
+      "effects": [
+        {
+          "type": "DirectDamage",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "core.attack.light.bonus",
+      "displayName": "Doppelschlag",
+      "playArea": "Attack",
+      "attackType": "Light",
+      "tags": ["forceful", "multi-hit"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 2 },
+        { "type": "BonusDamage", "amount": 1 }
+      ]
+    },
+    {
+      "id": "core.attack.light.healing",
+      "displayName": "Heilender Hieb",
+      "playArea": "Attack",
+      "attackType": "Light",
+      "tags": ["recovery"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 1 },
+        { "type": "Healing", "amount": 2 }
+      ]
+    },
+    {
+      "id": "core.attack.light.life-steal",
+      "displayName": "Blutklinge",
+      "playArea": "Attack",
+      "attackType": "Light",
+      "tags": ["vampiric"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 2 },
+        { "type": "LifeSteal", "amount": 100 }
+      ]
+    },
+    {
+      "id": "core.attack.light.poison",
+      "displayName": "Giftstich",
+      "playArea": "Attack",
+      "attackType": "Light",
+      "tags": ["toxic"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 1 }
+      ]
+    },
+    {
+      "id": "core.defense.block.shield",
+      "displayName": "Schildwall",
+      "playArea": "Defense",
+      "defenseType": "Block",
+      "effects": [
+        { "type": "Shield", "amount": 1 }
+      ]
+    },
+    {
+      "id": "rain.light.triple-cut",
+      "displayName": "Dreifachschnitt",
+      "playArea": "Attack",
+      "attackType": "Light",
+      "tags": ["precision", "multi-hit"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 2 },
+        { "type": "BonusDamage", "amount": 1 }
+      ],
+      "animationRecipe": {
+        "characterId": "Rain",
+        "status": "PreviewApproved",
+        "contactTimes": [0.10, 0.43, 0.77],
+        "contactSpacing": 1.90,
+        "clips": [
+          { "sourceUnitId": "100000102", "sourceFormName": "Rain", "animationKey": "3atk" },
+          { "sourceUnitId": "100000102", "sourceFormName": "Rain", "animationKey": "3atk" },
+          { "sourceUnitId": "100000102", "sourceFormName": "Rain", "animationKey": "3atk" }
+        ]
+      }
+    },
+    {
+      "id": "rain.light.forward-slash",
+      "displayName": "Vorwärtsschnitt",
+      "playArea": "Attack",
+      "attackType": "Light",
+      "tags": ["precision"],
+      "effects": [{ "type": "DirectDamage", "amount": 2 }],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100000102", "sourceFormName": "Rain", "animationKey": "standby" },
+          { "sourceUnitId": "100000102", "sourceFormName": "Rain", "animationKey": "2move" },
+          { "sourceUnitId": "100000102", "sourceFormName": "Rain", "animationKey": "3atk" }
+        ]
+      }
+    },
+    {
+      "id": "rain.light.hunter-flurry",
+      "displayName": "Jägerwirbel",
+      "playArea": "Attack",
+      "attackType": "Light",
+      "tags": ["multi-hit"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 2 },
+        { "type": "BonusDamage", "amount": 1 }
+      ],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100000116", "sourceFormName": "Hunter Rain", "animationKey": "2move" },
+          { "sourceUnitId": "100000116", "sourceFormName": "Hunter Rain", "animationKey": "3atk" },
+          { "sourceUnitId": "100000116", "sourceFormName": "Hunter Rain", "animationKey": "jump" }
+        ]
+      }
+    },
+    {
+      "id": "rain.light.chocobo-rush",
+      "displayName": "Chocobo-Ansturm",
+      "playArea": "Attack",
+      "attackType": "Light",
+      "tags": ["forceful"],
+      "effects": [{ "type": "DirectDamage", "amount": 2 }],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100021306", "sourceFormName": "Chocobo Rain", "animationKey": "standby" },
+          { "sourceUnitId": "100021306", "sourceFormName": "Chocobo Rain", "animationKey": "2move" },
+          { "sourceUnitId": "100021306", "sourceFormName": "Chocobo Rain", "animationKey": "3atk" }
+        ]
+      }
+    },
+    {
+      "id": "rain.light.vagrant-feint",
+      "displayName": "Wandererfinte",
+      "playArea": "Attack",
+      "attackType": "Light",
+      "tags": ["precision"],
+      "effects": [{ "type": "DirectDamage", "amount": 2 }],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100015006", "sourceFormName": "Vagrant Knight Rain", "animationKey": "standby" },
+          { "sourceUnitId": "100015006", "sourceFormName": "Vagrant Knight Rain", "animationKey": "2move" },
+          { "sourceUnitId": "100015006", "sourceFormName": "Vagrant Knight Rain", "animationKey": "3atk" }
+        ]
+      }
+    },
+    {
+      "id": "rain.light.crimson-siphon",
+      "displayName": "Blutroter Schnitt",
+      "playArea": "Attack",
+      "attackType": "Light",
+      "tags": ["vampiric"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 2 },
+        { "type": "LifeSteal", "amount": 100 }
+      ],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100037807", "sourceFormName": "Dark Rain", "animationKey": "2move" },
+          { "sourceUnitId": "100037807", "sourceFormName": "Dark Rain", "animationKey": "3atk" },
+          { "sourceUnitId": "100037807", "sourceFormName": "Dark Rain", "animationKey": "magicatk" }
+        ]
+      }
+    },
+    {
+      "id": "rain.heavy.royal-breaker",
+      "displayName": "Königlicher Brecher",
+      "playArea": "Attack",
+      "attackType": "Heavy",
+      "tags": ["forceful"],
+      "effects": [{ "type": "DirectDamage", "amount": 3 }],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100023207", "sourceFormName": "Aldore King Rain", "animationKey": "jump" },
+          { "sourceUnitId": "100023207", "sourceFormName": "Aldore King Rain", "animationKey": "3atk" },
+          { "sourceUnitId": "100023207", "sourceFormName": "Aldore King Rain", "animationKey": "atk1" }
+        ]
+      }
+    },
+    {
+      "id": "rain.heavy.demon-cleaver",
+      "displayName": "Dämonenspalter",
+      "playArea": "Attack",
+      "attackType": "Heavy",
+      "tags": ["forceful"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 2 },
+        { "type": "BonusDamage", "amount": 2 }
+      ],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "401000207", "sourceFormName": "Demon Rain", "animationKey": "jump" },
+          { "sourceUnitId": "401000207", "sourceFormName": "Demon Rain", "animationKey": "3atk" },
+          { "sourceUnitId": "401000207", "sourceFormName": "Demon Rain", "animationKey": "magicatk" }
+        ]
+      }
+    },
+    {
+      "id": "rain.heavy.inferno-crash",
+      "displayName": "Inferno-Einschlag",
+      "playArea": "Attack",
+      "attackType": "Heavy",
+      "tags": ["forceful"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 3 },
+        { "type": "BonusDamage", "amount": 1 }
+      ],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100027127", "sourceFormName": "Infernal Fire Rain", "animationKey": "limitmove" },
+          { "sourceUnitId": "100027127", "sourceFormName": "Infernal Fire Rain", "animationKey": "3atk" },
+          { "sourceUnitId": "100027127", "sourceFormName": "Infernal Fire Rain", "animationKey": "super" }
+        ]
+      }
+    },
+    {
+      "id": "rain.heavy.awakened-descent",
+      "displayName": "Erwachter Niederschlag",
+      "playArea": "Attack",
+      "attackType": "Heavy",
+      "tags": ["forceful", "multi-hit"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 2 },
+        { "type": "BonusDamage", "amount": 1 }
+      ],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100015807", "sourceFormName": "Awakened Rain", "animationKey": "jump" },
+          { "sourceUnitId": "100015807", "sourceFormName": "Awakened Rain", "animationKey": "3atk" },
+          { "sourceUnitId": "100015807", "sourceFormName": "Awakened Rain", "animationKey": "limitatk" }
+        ]
+      }
+    },
+    {
+      "id": "rain.class.fire-blade",
+      "displayName": "Feuerklinge",
+      "playArea": "Attack",
+      "attackType": "Class",
+      "tags": ["forceful"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 2 },
+        { "type": "BonusDamage", "amount": 1 }
+      ],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "PreviewApproved",
+        "clips": [
+          { "sourceUnitId": "100000102", "sourceFormName": "Rain", "animationKey": "magic" },
+          { "sourceUnitId": "100000102", "sourceFormName": "Rain", "animationKey": "magicatk" },
+          { "sourceUnitId": "100000102", "sourceFormName": "Rain", "animationKey": "limitatk" }
+        ]
+      }
+    },
+    {
+      "id": "rain.class.dark-nova",
+      "displayName": "Dunkle Nova",
+      "playArea": "Attack",
+      "attackType": "Class",
+      "tags": ["vampiric"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 2 },
+        { "type": "LifeSteal", "amount": 100 }
+      ],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100037807", "sourceFormName": "Dark Rain", "animationKey": "magic" },
+          { "sourceUnitId": "100037807", "sourceFormName": "Dark Rain", "animationKey": "magicatk" },
+          { "sourceUnitId": "100037807", "sourceFormName": "Dark Rain", "animationKey": "super" }
+        ]
+      }
+    },
+    {
+      "id": "rain.class.warriors-prayer",
+      "displayName": "Gebet des Kriegers",
+      "playArea": "Attack",
+      "attackType": "Class",
+      "tags": ["recovery"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 1 },
+        { "type": "Healing", "amount": 3 }
+      ],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100039317", "sourceFormName": "Rain -Warrior's Prayer-", "animationKey": "magic" },
+          { "sourceUnitId": "100039317", "sourceFormName": "Rain -Warrior's Prayer-", "animationKey": "magicatk" },
+          { "sourceUnitId": "100039317", "sourceFormName": "Rain -Warrior's Prayer-", "animationKey": "limitatk" }
+        ]
+      }
+    },
+    {
+      "id": "rain.class.neo-vision-burst",
+      "displayName": "Neo-Vision-Burst",
+      "playArea": "Attack",
+      "attackType": "Class",
+      "tags": ["precision", "multi-hit"],
+      "effects": [
+        { "type": "DirectDamage", "amount": 2 },
+        { "type": "BonusDamage", "amount": 2 }
+      ],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100031017", "sourceFormName": "Rain -Neo Vision-", "animationKey": "brave" },
+          { "sourceUnitId": "100031007", "sourceFormName": "Rain -Neo Vision-", "animationKey": "limitatk" },
+          { "sourceUnitId": "100031007", "sourceFormName": "Rain -Neo Vision-", "animationKey": "super" }
+        ]
+      }
+    },
+    {
+      "id": "rain.defense.parry.flame",
+      "displayName": "Flammenparade",
+      "playArea": "Defense",
+      "defenseType": "Parry",
+      "effects": [{ "type": "Shield", "amount": 1 }],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100027127", "sourceFormName": "Infernal Fire Rain", "animationKey": "2move" },
+          { "sourceUnitId": "100027127", "sourceFormName": "Infernal Fire Rain", "animationKey": "standby" },
+          { "sourceUnitId": "100027127", "sourceFormName": "Infernal Fire Rain", "animationKey": "1idle" }
+        ]
+      }
+    },
+    {
+      "id": "rain.defense.parry.demon",
+      "displayName": "Dämonenparade",
+      "playArea": "Defense",
+      "defenseType": "Parry",
+      "effects": [{ "type": "Shield", "amount": 1 }],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "401000207", "sourceFormName": "Demon Rain", "animationKey": "jump" },
+          { "sourceUnitId": "401000207", "sourceFormName": "Demon Rain", "animationKey": "standby" },
+          { "sourceUnitId": "401000207", "sourceFormName": "Demon Rain", "animationKey": "1idle" }
+        ]
+      }
+    },
+    {
+      "id": "rain.defense.block.royal",
+      "displayName": "Königswache",
+      "playArea": "Defense",
+      "defenseType": "Block",
+      "effects": [{ "type": "Shield", "amount": 1 }],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100023207", "sourceFormName": "Aldore King Rain", "animationKey": "standby" },
+          { "sourceUnitId": "100023207", "sourceFormName": "Aldore King Rain", "animationKey": "magic" },
+          { "sourceUnitId": "100023207", "sourceFormName": "Aldore King Rain", "animationKey": "1idle" }
+        ]
+      }
+    },
+    {
+      "id": "rain.defense.block.awakened",
+      "displayName": "Erwachte Barriere",
+      "playArea": "Defense",
+      "defenseType": "Block",
+      "effects": [{ "type": "Shield", "amount": 1 }],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100015807", "sourceFormName": "Awakened Rain", "animationKey": "magic" },
+          { "sourceUnitId": "100015807", "sourceFormName": "Awakened Rain", "animationKey": "standby" },
+          { "sourceUnitId": "100015807", "sourceFormName": "Awakened Rain", "animationKey": "1idle" }
+        ]
+      }
+    },
+    {
+      "id": "rain.defense.dodge.shadow-step",
+      "displayName": "Schattenschritt",
+      "playArea": "Defense",
+      "defenseType": "Dodge",
+      "effects": [{ "type": "Shield", "amount": 1 }],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100037807", "sourceFormName": "Dark Rain", "animationKey": "jump" },
+          { "sourceUnitId": "100037807", "sourceFormName": "Dark Rain", "animationKey": "limitmove" },
+          { "sourceUnitId": "100037807", "sourceFormName": "Dark Rain", "animationKey": "standby" }
+        ]
+      }
+    },
+    {
+      "id": "rain.defense.dodge.hunter-escape",
+      "displayName": "Jägerrolle",
+      "playArea": "Defense",
+      "defenseType": "Dodge",
+      "effects": [{ "type": "Shield", "amount": 1 }],
+      "animationRecipe": {
+        "characterId": "Rain", "status": "SourceSelected",
+        "clips": [
+          { "sourceUnitId": "100000116", "sourceFormName": "Hunter Rain", "animationKey": "jump" },
+          { "sourceUnitId": "100000116", "sourceFormName": "Hunter Rain", "animationKey": "2move" },
+          { "sourceUnitId": "100000116", "sourceFormName": "Hunter Rain", "animationKey": "standby" }
+        ]
+      }
+    }
+  ],
+  "decks": [
+    {
+      "id": "prototype.deck.standard",
+      "entries": [
+        {
+          "cardDefinitionId": "core.attack.light.standard",
+          "copies": 4
+        },
+        {
+          "cardDefinitionId": "core.defense.block.shield",
+          "copies": 3
+        },
+        {
+          "cardDefinitionId": "core.attack.light.bonus",
+          "copies": 4
+        },
+        {
+          "cardDefinitionId": "core.attack.light.healing",
+          "copies": 3
+        },
+        {
+          "cardDefinitionId": "core.attack.light.life-steal",
+          "copies": 3
+        },
+        {
+          "cardDefinitionId": "core.attack.light.poison",
+          "copies": 3
+        }
+      ]
+    },
+    {
+      "id": "character.rain.deck.v0.1",
+      "entries": [
+        { "cardDefinitionId": "rain.light.triple-cut", "copies": 1 },
+        { "cardDefinitionId": "rain.light.forward-slash", "copies": 1 },
+        { "cardDefinitionId": "rain.light.hunter-flurry", "copies": 1 },
+        { "cardDefinitionId": "rain.light.chocobo-rush", "copies": 1 },
+        { "cardDefinitionId": "rain.light.vagrant-feint", "copies": 1 },
+        { "cardDefinitionId": "rain.light.crimson-siphon", "copies": 1 },
+        { "cardDefinitionId": "rain.heavy.royal-breaker", "copies": 1 },
+        { "cardDefinitionId": "rain.heavy.demon-cleaver", "copies": 1 },
+        { "cardDefinitionId": "rain.heavy.inferno-crash", "copies": 1 },
+        { "cardDefinitionId": "rain.heavy.awakened-descent", "copies": 1 },
+        { "cardDefinitionId": "rain.class.fire-blade", "copies": 1 },
+        { "cardDefinitionId": "rain.class.dark-nova", "copies": 1 },
+        { "cardDefinitionId": "rain.class.warriors-prayer", "copies": 1 },
+        { "cardDefinitionId": "rain.class.neo-vision-burst", "copies": 1 },
+        { "cardDefinitionId": "rain.defense.parry.flame", "copies": 1 },
+        { "cardDefinitionId": "rain.defense.parry.demon", "copies": 1 },
+        { "cardDefinitionId": "rain.defense.block.royal", "copies": 1 },
+        { "cardDefinitionId": "rain.defense.block.awakened", "copies": 1 },
+        { "cardDefinitionId": "rain.defense.dodge.shadow-step", "copies": 1 },
+        { "cardDefinitionId": "rain.defense.dodge.hunter-escape", "copies": 1 }
+      ]
+    }
+  ],
+  "encounters": [
+    {
+      "id": "prototype.encounter.opening",
+      "displayName": "Dunkler Lehrling",
+      "enemyCharacterId": "Fina",
+      "enemyDeckId": "prototype.deck.standard",
+      "phases": [
+        {
+          "id": "default",
+          "displayName": "Dunkler Lehrling",
+          "activatesAtOrBelowHealth": 100,
+          "planStyle": "Training"
+        }
+      ]
+    },
+    {
+      "id": "prototype.encounter.second",
+      "displayName": "Schattenstratege",
+      "enemyCharacterId": "Sakura",
+      "enemyDeckId": "prototype.deck.standard",
+      "phases": [
+        {
+          "id": "default",
+          "displayName": "Schattenstratege",
+          "activatesAtOrBelowHealth": 100,
+          "planStyle": "Adaptive"
+        }
+      ]
+    },
+    {
+      "id": "prototype.encounter.elite",
+      "displayName": "Verfluchter Schwertkämpfer",
+      "enemyCharacterId": "Lasswell",
+      "enemyDeckId": "prototype.deck.standard",
+      "phases": [
+        {
+          "id": "default",
+          "displayName": "Verfluchter Schwertkämpfer",
+          "activatesAtOrBelowHealth": 100,
+          "planStyle": "Combo"
+        }
+      ]
+    },
+    {
+      "id": "prototype.encounter.boss",
+      "displayName": "Meister der Finsternis",
+      "enemyCharacterId": "Sol",
+      "enemyDeckId": "prototype.deck.standard",
+      "phases": [
+        {
+          "id": "veil",
+          "displayName": "Der Schleier",
+          "activatesAtOrBelowHealth": 100,
+          "planStyle": "Adaptive"
+        },
+        {
+          "id": "unleashed",
+          "displayName": "Entfesselte Finsternis",
+          "activatesAtOrBelowHealth": 50,
+          "planStyle": "Combo"
+        }
+      ]
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "prototype.campaign.first-run",
+      "entryNodeIds": ["battle-1"],
+      "nodes": [
+        {
+          "id": "battle-1",
+          "displayName": "Dunkler Lehrling",
+          "description": "Ein junger Magier bewacht den Eingang in die verdunkelten Ruinen.",
+          "kind": "Battle",
+          "encounterId": "prototype.encounter.opening",
+          "nextNodeIds": ["reward-1"],
+          "rewards": []
+        },
+        {
+          "id": "reward-1",
+          "displayName": "Beutewahl",
+          "description": "Zwischen zerbrochenen Altären warten drei geborgene Schätze.",
+          "kind": "Reward",
+          "encounterId": "",
+          "nextNodeIds": ["battle-2"],
+          "rewards": [
+            {
+              "id": "reward-1-a",
+              "kind": "Card",
+              "cardDefinitionId": "core.attack.light.standard"
+            },
+            {
+              "id": "reward-1-b",
+              "kind": "Card",
+              "cardDefinitionId": "core.attack.light.standard"
+            },
+            {
+              "id": "reward-1-c",
+              "kind": "Weapon",
+              "weaponClassId": "weapon.greatsword",
+              "visualAssetId": "default.prototype-greatsword",
+              "displayName": "Runen-Grossschwert",
+              "rarity": "Rare",
+              "buildId": "critical"
+            }
+          ]
+        },
+        {
+          "id": "battle-2",
+          "displayName": "Schattenstratege",
+          "description": "Ein listiger Gegner plant seinen Angriff im flackernden Zwielicht.",
+          "kind": "Battle",
+          "encounterId": "prototype.encounter.second",
+          "nextNodeIds": ["elite-1"],
+          "rewards": []
+        },
+        {
+          "id": "elite-1",
+          "displayName": "Verfluchter Schwertkämpfer",
+          "description": "Eine berüchtigte Klinge fordert jeden heraus, der weiterziehen will.",
+          "kind": "EliteBattle",
+          "encounterId": "prototype.encounter.elite",
+          "nextNodeIds": ["boss-1"],
+          "rewards": []
+        },
+        {
+          "id": "boss-1",
+          "displayName": "Meister der Finsternis",
+          "description": "Im Herzen der Ruinen wartet der Herrscher über die lebenden Schatten.",
+          "kind": "BossBattle",
+          "encounterId": "prototype.encounter.boss",
+          "nextNodeIds": [],
+          "rewards": []
+        }
+      ]
+    }
+  ]
+}

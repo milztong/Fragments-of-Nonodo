@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: fc3664c240c23ae45b41934e5bd6e764
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4517551807285637602
+    second: swordsman-advance-rear-v1_0
+  - first:
+      213: 692222222805907633
+    second: swordsman-advance-rear-v1_1
+  - first:
+      213: 2363990593170228386
+    second: swordsman-advance-rear-v1_2
+  - first:
+      213: 4159422425118248406
+    second: swordsman-advance-rear-v1_3
+  - first:
+      213: 215408744642570175
+    second: swordsman-advance-rear-v1_4
+  - first:
+      213: -5780795936632490462
+    second: swordsman-advance-rear-v1_5
+  - first:
+      213: 300435955064462206
+    second: swordsman-advance-rear-v1_6
+  - first:
+      213: 3828258741283462899
+    second: swordsman-advance-rear-v1_7
+  - first:
+      213: 7983319287505031278
+    second: swordsman-advance-rear-v1_8
+  - first:
+      213: 7239085388479082617
+    second: swordsman-advance-rear-v1_9
+  - first:
+      213: -122887017103660304
+    second: swordsman-advance-rear-v1_10
+  - first:
+      213: 2537133991534345393
+    second: swordsman-advance-rear-v1_11
+  - first:
+      213: 307336713416020209
+    second: swordsman-advance-rear-v1_12
+  - first:
+      213: -6776046027318798904
+    second: swordsman-advance-rear-v1_13
+  - first:
+      213: 6659822927084303676
+    second: swordsman-advance-rear-v1_14
+  - first:
+      213: -2337444484916996915
+    second: swordsman-advance-rear-v1_15
+  - first:
+      213: -1882381896489184969
+    second: swordsman-advance-rear-v1_16
+  - first:
+      213: -3318867333799034020
+    second: swordsman-advance-rear-v1_17
+  - first:
+      213: 2906332556890414526
+    second: swordsman-advance-rear-v1_18
+  - first:
+      213: -2306690356246088631
+    second: swordsman-advance-rear-v1_19
+  - first:
+      213: -2026989865229522252
+    second: swordsman-advance-rear-v1_20
+  - first:
+      213: 4634851894896990568
+    second: swordsman-advance-rear-v1_21
+  - first:
+      213: -4780120139744709396
+    second: swordsman-advance-rear-v1_22
+  - first:
+      213: -6064015072721635533
+    second: swordsman-advance-rear-v1_23
+  - first:
+      213: 7139994512709291671
+    second: swordsman-advance-rear-v1_24
+  - first:
+      213: -2586064534012154254
+    second: swordsman-advance-rear-v1_25
+  - first:
+      213: 3135366140146577425
+    second: swordsman-advance-rear-v1_26
+  - first:
+      213: -5728694163501749243
+    second: swordsman-advance-rear-v1_27
+  - first:
+      213: 492336035290450371
+    second: swordsman-advance-rear-v1_28
+  - first:
+      213: -8037798929197162517
+    second: swordsman-advance-rear-v1_29
+  - first:
+      213: 1466965707227905434
+    second: swordsman-advance-rear-v1_30
+  - first:
+      213: 674201822164937112
+    second: swordsman-advance-rear-v1_31
+  - first:
+      213: -3794341336515954483
+    second: swordsman-advance-rear-v1_32
+  - first:
+      213: -2161560475666039696
+    second: swordsman-advance-rear-v1_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1076
+        height: 1207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e13fa70f6191be30800000000000000
+      internalID: 4517551807285637602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_1
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 69
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b83affa1744b9900800000000000000
+      internalID: 692222222805907633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 56
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4c6466be49ec020800000000000000
+      internalID: 2363990593170228386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_3
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 74
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd87f778ac39b930800000000000000
+      internalID: 4159422425118248406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_4
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 66
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7eee9ac194df200800000000000000
+      internalID: 215408744642570175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_5
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 50
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226bffd39bc76cfa0800000000000000
+      internalID: -5780795936632490462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_6
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 267
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b5f5bc8ec5b2400800000000000000
+      internalID: 300435955064462206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_7
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 592
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe1c7eca05b02530800000000000000
+      internalID: 3828258741283462899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_8
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 266
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60134438927ace60800000000000000
+      internalID: 7983319287505031278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_9
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 110
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97034077ec5667460800000000000000
+      internalID: 7239085388479082617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_10
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1092
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa6706b8ea6b4ef0800000000000000
+      internalID: -122887017103660304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_11
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1090
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc39f84ce5b53320800000000000000
+      internalID: 2537133991534345393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_12
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 1108
+        width: 258
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0199dcc11e34400800000000000000
+      internalID: 307336713416020209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_13
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1082
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c557f70a06a6f1a0800000000000000
+      internalID: -6776046027318798904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_14
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 1112
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35bcdbbaa17c6c50800000000000000
+      internalID: 6659822927084303676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_15
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1076
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4935210aabf8fd0800000000000000
+      internalID: -2337444484916996915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_16
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 1082
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731d22073af60e5e0800000000000000
+      internalID: -1882381896489184969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_17
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 981
+        width: 68
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53c2487eb301f1d0800000000000000
+      internalID: -3318867333799034020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_18
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1108
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd1b94ef0e555820800000000000000
+      internalID: 2906332556890414526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_19
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1094
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944f125a75dfcffd0800000000000000
+      internalID: -2306690356246088631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_20
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1123
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba6daff47faed3e0800000000000000
+      internalID: -2026989865229522252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_21
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1116
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86991eded3d425040800000000000000
+      internalID: 4634851894896990568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_22
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 857
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce473de1f0a99adb0800000000000000
+      internalID: -4780120139744709396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_23
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 930
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337ffcd7b6a48dba0800000000000000
+      internalID: -6064015072721635533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_24
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 989
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e86441e2b561360800000000000000
+      internalID: 7139994512709291671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_25
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 323
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e28f302047c1cd0800000000000000
+      internalID: -2586064534012154254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_26
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 290
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110793084ee038b20800000000000000
+      internalID: 3135366140146577425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_27
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 258
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cef9d92079f70b0800000000000000
+      internalID: -5728694163501749243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_28
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 841
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c98c9df30125d600800000000000000
+      internalID: 492336035290450371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_29
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 218
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef1031c570047090800000000000000
+      internalID: -8037798929197162517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_30
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 819
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9dbff4d985bb5410800000000000000
+      internalID: 1466965707227905434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_31
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 843
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899ef053cfe3b5900800000000000000
+      internalID: 674201822164937112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_32
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 185
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8b26068aac75bc0800000000000000
+      internalID: -3794341336515954483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: swordsman-advance-rear-v1_33
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 31
+        width: 220
+        height: 1196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07cb66723389002e0800000000000000
+      internalID: -2161560475666039696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      swordsman-advance-rear-v1_0: 4517551807285637602
+      swordsman-advance-rear-v1_1: 692222222805907633
+      swordsman-advance-rear-v1_10: -122887017103660304
+      swordsman-advance-rear-v1_11: 2537133991534345393
+      swordsman-advance-rear-v1_12: 307336713416020209
+      swordsman-advance-rear-v1_13: -6776046027318798904
+      swordsman-advance-rear-v1_14: 6659822927084303676
+      swordsman-advance-rear-v1_15: -2337444484916996915
+      swordsman-advance-rear-v1_16: -1882381896489184969
+      swordsman-advance-rear-v1_17: -3318867333799034020
+      swordsman-advance-rear-v1_18: 2906332556890414526
+      swordsman-advance-rear-v1_19: -2306690356246088631
+      swordsman-advance-rear-v1_2: 2363990593170228386
+      swordsman-advance-rear-v1_20: -2026989865229522252
+      swordsman-advance-rear-v1_21: 4634851894896990568
+      swordsman-advance-rear-v1_22: -4780120139744709396
+      swordsman-advance-rear-v1_23: -6064015072721635533
+      swordsman-advance-rear-v1_24: 7139994512709291671
+      swordsman-advance-rear-v1_25: -2586064534012154254
+      swordsman-advance-rear-v1_26: 3135366140146577425
+      swordsman-advance-rear-v1_27: -5728694163501749243
+      swordsman-advance-rear-v1_28: 492336035290450371
+      swordsman-advance-rear-v1_29: -8037798929197162517
+      swordsman-advance-rear-v1_3: 4159422425118248406
+      swordsman-advance-rear-v1_30: 1466965707227905434
+      swordsman-advance-rear-v1_31: 674201822164937112
+      swordsman-advance-rear-v1_32: -3794341336515954483
+      swordsman-advance-rear-v1_33: -2161560475666039696
+      swordsman-advance-rear-v1_4: 215408744642570175
+      swordsman-advance-rear-v1_5: -5780795936632490462
+      swordsman-advance-rear-v1_6: 300435955064462206
+      swordsman-advance-rear-v1_7: 3828258741283462899
+      swordsman-advance-rear-v1_8: 7983319287505031278
+      swordsman-advance-rear-v1_9: 7239085388479082617
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

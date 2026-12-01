@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stick-card-roguelike.local/schemas/weapon-class-catalog.schema.json",
+  "title": "Weapon Class Catalog",
+  "description": "Versioned definitions that map extensible weapon identities to controlled rig and animation profiles.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "formatVersion",
+    "catalogVersion",
+    "classes"
+  ],
+  "properties": {
+    "formatVersion": {
+      "const": 1
+    },
+    "catalogVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "classes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/weaponClass"
+      }
+    }
+  },
+  "$defs": {
+    "characterId": {
+      "enum": [
+        "Rain", "Lasswell", "Fina", "Sakura", "Nichol", "Charlotte",
+        "Lightning", "Jake", "Cloud", "Terra", "Physalis", "Zidane",
+        "Akstar", "Tidus", "Tifa", "Elena", "Raegen", "Shantotto",
+        "Cecil", "Aileen", "Rikku", "Balthier", "Sephiroth", "Noctis",
+        "Yuna", "Aerith", "Squall", "Firion", "OnionKnight", "Kain",
+        "Rydia", "Vivi", "Bartz", "Sora", "Lunafreya", "Sol", "Lid",
+        "Ramza", "Ace", "Fryevia"
+      ]
+    },
+    "weaponClassId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$"
+    },
+    "visibleText": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^[^\\x00-\\x1F\\x7F]+$"
+    },
+    "weaponClass": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "displayName",
+        "rigProfile",
+        "animationProfileId",
+        "generationShapeDescription",
+        "compatibleCharacterIds"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/weaponClassId"
+        },
+        "displayName": {
+          "$ref": "#/$defs/visibleText"
+        },
+        "rigProfile": {
+          "enum": [
+            "Blade",
+            "HeavyBlade",
+            "FocusStaff"
+          ]
+        },
+        "animationProfileId": {
+          "$ref": "#/$defs/weaponClassId"
+        },
+        "generationShapeDescription": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240,
+          "pattern": "^[^\\x00-\\x1F\\x7F]+$"
+        },
+        "compatibleCharacterIds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/characterId"
+          }
+        }
+      }
+    }
+  }
+}

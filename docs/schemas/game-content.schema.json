@@ -1,0 +1,286 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stick-card-roguelike.local/schemas/game-content.schema.json",
+  "title": "Stick Card Roguelike Game Content",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "cards", "decks", "encounters", "campaigns"],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cards": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/card"
+      }
+    },
+    "decks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/deck"
+      }
+    },
+    "encounters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/encounter"
+      }
+    },
+    "campaigns": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/campaign"
+      }
+    }
+  },
+  "$defs": {
+    "characterId": {
+      "enum": [
+        "Rain", "Lasswell", "Fina", "Sakura", "Nichol", "Charlotte",
+        "Lightning", "Jake", "Cloud", "Terra", "Physalis", "Zidane",
+        "Akstar", "Tidus", "Tifa", "Elena", "Raegen", "Shantotto",
+        "Cecil", "Aileen", "Rikku", "Balthier", "Sephiroth", "Noctis",
+        "Yuna", "Aerith", "Squall", "Firion", "OnionKnight", "Kain",
+        "Rydia", "Vivi", "Bartz", "Sora", "Lunafreya", "Sol", "Lid",
+        "Ramza", "Ace", "Fryevia"
+      ]
+    },
+    "card": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "displayName", "playArea", "effects"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "playArea": {
+          "enum": ["Attack", "Defense"]
+        },
+        "attackType": {
+          "enum": ["Light", "Heavy", "Class"]
+        },
+        "defenseType": {
+          "enum": ["Parry", "Block", "Dodge"]
+        },
+        "tags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "maxLength": 64
+          }
+        },
+        "effects": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/effect"
+          }
+        },
+        "animationRecipe": {
+          "$ref": "#/$defs/cardAnimationRecipe"
+        }
+      },
+      "oneOf": [
+        {
+          "properties": { "playArea": { "const": "Attack" } },
+          "required": ["attackType"],
+          "not": { "required": ["defenseType"] }
+        },
+        {
+          "properties": { "playArea": { "const": "Defense" } },
+          "required": ["defenseType"],
+          "not": { "required": ["attackType"] }
+        }
+      ]
+    },
+    "cardAnimationRecipe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["characterId", "status", "clips"],
+      "properties": {
+        "characterId": { "$ref": "#/$defs/characterId" },
+        "status": { "enum": ["SourceSelected", "PreviewApproved"] },
+        "clips": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": { "$ref": "#/$defs/cardAnimationClip" }
+        }
+      }
+    },
+    "cardAnimationClip": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sourceUnitId", "sourceFormName", "animationKey"],
+      "properties": {
+        "sourceUnitId": { "type": "string", "minLength": 1 },
+        "sourceFormName": { "type": "string", "minLength": 1 },
+        "animationKey": { "type": "string", "minLength": 1 }
+      }
+    },
+    "effect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "amount"],
+      "properties": {
+        "type": {
+          "enum": ["DirectDamage", "BonusDamage", "LifeSteal", "Healing", "Shield"]
+        },
+        "amount": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "deck": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "entries"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entries": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/deckEntry"
+          }
+        }
+      }
+    },
+    "deckEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cardDefinitionId", "copies"],
+      "properties": {
+        "cardDefinitionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "copies": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "encounter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "displayName", "enemyCharacterId", "enemyDeckId", "phases"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "displayName": { "type": "string", "minLength": 1 },
+        "enemyCharacterId": { "$ref": "#/$defs/characterId" },
+        "enemyDeckId": { "type": "string", "minLength": 1 },
+        "phases": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/encounterPhase" }
+        }
+      }
+    },
+    "encounterPhase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "displayName", "activatesAtOrBelowHealth", "planStyle"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "displayName": { "type": "string", "minLength": 1 },
+        "activatesAtOrBelowHealth": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "planStyle": { "enum": ["Training", "Adaptive", "Combo"] }
+      }
+    },
+    "campaign": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "entryNodeIds", "nodes"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "entryNodeIds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "nodes": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/campaignNode" }
+        }
+      }
+    },
+    "campaignNode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "displayName", "description", "kind", "encounterId", "nextNodeIds", "rewards"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "displayName": { "type": "string", "minLength": 1 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "kind": { "enum": ["Battle", "Reward", "EliteBattle", "BossBattle"] },
+        "encounterId": { "type": "string" },
+        "nextNodeIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "rewards": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/campaignReward" }
+        }
+      }
+    },
+    "campaignReward": {
+      "oneOf": [
+        { "$ref": "#/$defs/campaignCardReward" },
+        { "$ref": "#/$defs/campaignWeaponReward" }
+      ]
+    },
+    "campaignCardReward": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "cardDefinitionId"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "kind": { "const": "Card" },
+        "cardDefinitionId": { "type": "string", "minLength": 1 }
+      }
+    },
+    "campaignWeaponReward": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "weaponClassId", "visualAssetId", "displayName", "rarity"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "kind": { "const": "Weapon" },
+        "weaponClassId": { "type": "string", "minLength": 1 },
+        "visualAssetId": { "type": "string", "minLength": 1 },
+        "displayName": { "type": "string", "minLength": 1 },
+        "rarity": { "enum": ["Common", "Rare", "Epic", "Legendary"] },
+        "buildId": { "enum": ["power", "critical", "bleed", "poison", "life-drain"] }
+      }
+    }
+  }
+}

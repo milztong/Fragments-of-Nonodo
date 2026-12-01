@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: 0a9e579b1c7800f43b2327efd54f9767
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5237401097825941638
+    second: dark-mage-body-sheet-v2_0
+  - first:
+      213: -2559335584978683078
+    second: dark-mage-body-sheet-v2_1
+  - first:
+      213: -8531438159140903054
+    second: dark-mage-body-sheet-v2_2
+  - first:
+      213: 4620922372974151760
+    second: dark-mage-body-sheet-v2_3
+  - first:
+      213: -650577038899734109
+    second: dark-mage-body-sheet-v2_4
+  - first:
+      213: -5746602595742499903
+    second: dark-mage-body-sheet-v2_5
+  - first:
+      213: 766025480742970570
+    second: dark-mage-body-sheet-v2_6
+  - first:
+      213: 5816302446113413284
+    second: dark-mage-body-sheet-v2_7
+  - first:
+      213: -8960385020182512319
+    second: dark-mage-body-sheet-v2_8
+  - first:
+      213: -3330231183668291994
+    second: dark-mage-body-sheet-v2_9
+  - first:
+      213: 3288982420473479493
+    second: dark-mage-body-sheet-v2_10
+  - first:
+      213: 2891027162476871782
+    second: dark-mage-body-sheet-v2_11
+  - first:
+      213: 1438516444201685897
+    second: dark-mage-body-sheet-v2_12
+  - first:
+      213: -8643997604398469207
+    second: dark-mage-body-sheet-v2_13
+  - first:
+      213: -7013203837778919198
+    second: dark-mage-body-sheet-v2_14
+  - first:
+      213: -2114264665285392330
+    second: dark-mage-body-sheet-v2_15
+  - first:
+      213: -8575398587800413133
+    second: dark-mage-body-sheet-v2_16
+  - first:
+      213: 6155208507037660799
+    second: dark-mage-body-sheet-v2_17
+  - first:
+      213: 6330162377989904407
+    second: dark-mage-body-sheet-v2_18
+  - first:
+      213: 509197450352823392
+    second: dark-mage-body-sheet-v2_19
+  - first:
+      213: 5857042916174348602
+    second: dark-mage-body-sheet-v2_20
+  - first:
+      213: -5788270409199840817
+    second: dark-mage-body-sheet-v2_21
+  - first:
+      213: 7176364788532342175
+    second: dark-mage-body-sheet-v2_22
+  - first:
+      213: -5793009029497700357
+    second: dark-mage-body-sheet-v2_23
+  - first:
+      213: 1923998710018726921
+    second: dark-mage-body-sheet-v2_24
+  - first:
+      213: 111693538145334972
+    second: dark-mage-body-sheet-v2_25
+  - first:
+      213: -3502134701957827067
+    second: dark-mage-body-sheet-v2_26
+  - first:
+      213: 727436819394148589
+    second: dark-mage-body-sheet-v2_27
+  - first:
+      213: -2514114146224845713
+    second: dark-mage-body-sheet-v2_28
+  - first:
+      213: -6692800950265771902
+    second: dark-mage-body-sheet-v2_29
+  - first:
+      213: -8626625676186038437
+    second: dark-mage-body-sheet-v2_30
+  - first:
+      213: 848445399631934965
+    second: dark-mage-body-sheet-v2_31
+  - first:
+      213: -3580002740908917456
+    second: dark-mage-body-sheet-v2_32
+  - first:
+      213: -7584067026663579096
+    second: dark-mage-body-sheet-v2_33
+  - first:
+      213: 8114043947919936114
+    second: dark-mage-body-sheet-v2_34
+  - first:
+      213: 4709946708289193565
+    second: dark-mage-body-sheet-v2_35
+  - first:
+      213: -3616058823685901999
+    second: dark-mage-body-sheet-v2_36
+  - first:
+      213: -1351799040595756466
+    second: dark-mage-body-sheet-v2_37
+  - first:
+      213: -6649319844203999087
+    second: dark-mage-body-sheet-v2_38
+  - first:
+      213: -7529073807366226459
+    second: dark-mage-body-sheet-v2_39
+  - first:
+      213: -472534085960961556
+    second: dark-mage-body-sheet-v2_40
+  - first:
+      213: -1128468584530626348
+    second: dark-mage-body-sheet-v2_41
+  - first:
+      213: 7716629089010843431
+    second: dark-mage-body-sheet-v2_42
+  - first:
+      213: -5880715717241468070
+    second: dark-mage-body-sheet-v2_43
+  - first:
+      213: -7909727093844891530
+    second: dark-mage-body-sheet-v2_44
+  - first:
+      213: -9073316992833450378
+    second: dark-mage-body-sheet-v2_45
+  - first:
+      213: 6704317672810011231
+    second: dark-mage-body-sheet-v2_46
+  - first:
+      213: 8807047868921985460
+    second: dark-mage-body-sheet-v2_47
+  - first:
+      213: 7443235435417368995
+    second: dark-mage-body-sheet-v2_48
+  - first:
+      213: 2328888155802134799
+    second: dark-mage-body-sheet-v2_49
+  - first:
+      213: 7805035043514752095
+    second: dark-mage-body-sheet-v2_50
+  - first:
+      213: -1636734462453594008
+    second: dark-mage-body-sheet-v2_51
+  - first:
+      213: -7687655167532519030
+    second: dark-mage-body-sheet-v2_52
+  - first:
+      213: -706297279948224419
+    second: dark-mage-body-sheet-v2_53
+  - first:
+      213: -6675482843389155604
+    second: dark-mage-body-sheet-v2_54
+  - first:
+      213: -7144662589316114048
+    second: dark-mage-body-sheet-v2_55
+  - first:
+      213: -5458148206315193838
+    second: dark-mage-body-sheet-v2_56
+  - first:
+      213: 7409629376369071843
+    second: dark-mage-body-sheet-v2_57
+  - first:
+      213: -688884120917983910
+    second: dark-mage-body-sheet-v2_58
+  - first:
+      213: 94419192975274024
+    second: dark-mage-body-sheet-v2_59
+  - first:
+      213: 6282775929486770938
+    second: dark-mage-body-sheet-v2_60
+  - first:
+      213: 2529807931235170030
+    second: dark-mage-body-sheet-v2_61
+  - first:
+      213: 5194331125669985398
+    second: dark-mage-body-sheet-v2_62
+  - first:
+      213: 5019509083421051492
+    second: dark-mage-body-sheet-v2_63
+  - first:
+      213: -4837265542660005357
+    second: dark-mage-body-sheet-v2_64
+  - first:
+      213: -1383114699423085058
+    second: dark-mage-body-sheet-v2_65
+  - first:
+      213: 8864155896906594090
+    second: dark-mage-body-sheet-v2_66
+  - first:
+      213: 3587198800085173122
+    second: dark-mage-body-sheet-v2_67
+  - first:
+      213: 434009739736517488
+    second: dark-mage-body-sheet-v2_68
+  - first:
+      213: -4078573326412386227
+    second: dark-mage-body-sheet-v2_69
+  - first:
+      213: 5369403567714783676
+    second: dark-mage-body-sheet-v2_70
+  - first:
+      213: -3409224178572628602
+    second: dark-mage-body-sheet-v2_71
+  - first:
+      213: -1245845700748291594
+    second: dark-mage-body-sheet-v2_72
+  - first:
+      213: 2418184028594597599
+    second: dark-mage-body-sheet-v2_73
+  - first:
+      213: -1044654847875843137
+    second: dark-mage-body-sheet-v2_74
+  - first:
+      213: 7270962641526104601
+    second: dark-mage-body-sheet-v2_75
+  - first:
+      213: -2783317301449849077
+    second: dark-mage-body-sheet-v2_76
+  - first:
+      213: -5812279929064885438
+    second: dark-mage-body-sheet-v2_77
+  - first:
+      213: 4332291332372389821
+    second: dark-mage-body-sheet-v2_78
+  - first:
+      213: 2262338175897581700
+    second: dark-mage-body-sheet-v2_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 922
+        width: 254
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688f72eac8cfea840800000000000000
+      internalID: 5237401097825941638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_1
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 924
+        width: 355
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b345c68d96b7cd0800000000000000
+      internalID: -2559335584978683078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_2
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1205
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277a13d123e3a9980800000000000000
+      internalID: -8531438159140903054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_3
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 890
+        width: 270
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05887cf5a60d02040800000000000000
+      internalID: 4620922372974151760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_4
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 902
+        width: 250
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a91b5941afa8f6f0800000000000000
+      internalID: -650577038899734109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_5
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1010
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb3e6fc267ff30b0800000000000000
+      internalID: -5746602595742499903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_6
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 975
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4259cbd1871aa00800000000000000
+      internalID: 766025480742970570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_7
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 979
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a853d63248a7b050800000000000000
+      internalID: 5816302446113413284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_8
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 983
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d3a4d5c4156a380800000000000000
+      internalID: -8960385020182512319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_9
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 908
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666d58df164a8c1d0800000000000000
+      internalID: -3330231183668291994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_10
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 928
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54183dce510d4ad20800000000000000
+      internalID: 3288982420473479493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_11
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 926
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660807f03edfe1820800000000000000
+      internalID: 2891027162476871782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_12
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 606
+        width: 268
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983133c9513a6f310800000000000000
+      internalID: 1438516444201685897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_13
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 915
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af60860af95a0880800000000000000
+      internalID: -8643997604398469207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_14
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 912
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e008cf54481cae90800000000000000
+      internalID: -7013203837778919198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_15
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 898
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63801802d7f98a2e0800000000000000
+      internalID: -2114264665285392330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_16
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 545
+        width: 325
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c15c63b601ef880800000000000000
+      internalID: -8575398587800413133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_17
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 882
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7631748681bb6550800000000000000
+      internalID: 6155208507037660799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_18
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 558
+        width: 313
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71851a6e42149d750800000000000000
+      internalID: 6330162377989904407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_19
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 616
+        width: 280
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c80dc1268011700800000000000000
+      internalID: 509197450352823392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_20
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 768
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a314ac41085684150800000000000000
+      internalID: 5857042916174348602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_21
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 720
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc11dbbfabeebafa0800000000000000
+      internalID: -5788270409199840817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_22
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 730
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d671fc0c1979360800000000000000
+      internalID: 7176364788532342175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_23
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 701
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffb828faf81b9fa0800000000000000
+      internalID: -5793009029497700357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_24
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 703
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cd9fa02aa63ba10800000000000000
+      internalID: 1923998710018726921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_25
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 624
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6fbd06ea0dc8100800000000000000
+      internalID: 111693538145334972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_26
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 624
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5063c3e2b0be56fc0800000000000000
+      internalID: -3502134701957827067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_27
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 612
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de83780eeef581a00800000000000000
+      internalID: 727436819394148589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_28
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 630
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ccb7d11821c1dd0800000000000000
+      internalID: -2514114146224845713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_29
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 628
+        width: 13
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2880307eef46e13a0800000000000000
+      internalID: -6692800950265771902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_30
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 618
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fcaa047a1184880800000000000000
+      internalID: -8626625676186038437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_31
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 620
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f53060889846cb00800000000000000
+      internalID: 848445399631934965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_32
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 613
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03df23d8976415ec0800000000000000
+      internalID: -3580002740908917456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_33
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 631
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822e6faa83bffb690800000000000000
+      internalID: -7584067026663579096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_34
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 630
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a0da70bffda9070800000000000000
+      internalID: 8114043947919936114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_35
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 625
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56099aa3971d5140800000000000000
+      internalID: 4709946708289193565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_36
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 620
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151f84798ad21ddc0800000000000000
+      internalID: -3616058823685901999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_37
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 606
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a73994fe17d3de0800000000000000
+      internalID: -1351799040595756466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_38
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 625
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190d340d4ded8b3a0800000000000000
+      internalID: -6649319844203999087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_39
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 627
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edfc30534b538790800000000000000
+      internalID: -7529073807366226459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_40
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 626
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1780e90c83179f0800000000000000
+      internalID: -472534085960961556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_41
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 616
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d83dde1dcfd650f0800000000000000
+      internalID: -1128468584530626348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_42
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 616
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fffe1a549f61b60800000000000000
+      internalID: 7716629089010843431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_43
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 614
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b04c86630836ea0800000000000000
+      internalID: -5880715717241468070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_44
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 298
+        width: 282
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678a71d9d110b3290800000000000000
+      internalID: -7909727093844891530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_45
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 580
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e85ab744a151280800000000000000
+      internalID: -9073316992833450378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_46
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 579
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ad63507658a0d50800000000000000
+      internalID: 6704317672810011231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_47
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 151
+        width: 336
+        height: 446
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9b4f2006be83a70800000000000000
+      internalID: 8807047868921985460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_48
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 309
+        width: 264
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9f6ab413fab4760800000000000000
+      internalID: 7443235435417368995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_49
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 313
+        width: 278
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f096330507fd15020800000000000000
+      internalID: 2328888155802134799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_50
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 516
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c1c2ce40e015c60800000000000000
+      internalID: 7805035043514752095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_51
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 480
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86840dd9da62949e0800000000000000
+      internalID: -1636734462453594008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_52
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 430
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8137872b56ff4590800000000000000
+      internalID: -7687655167532519030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_53
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 428
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d588cd2bd5ab236f0800000000000000
+      internalID: -706297279948224419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_54
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 405
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6239fd8bbeb53a0800000000000000
+      internalID: -6675482843389155604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_55
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 361
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0895ac3aa3f09dc90800000000000000
+      internalID: -7144662589316114048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_56
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 374
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ab527ff13c044b0800000000000000
+      internalID: -5458148206315193838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_57
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 365
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e617cfe8aa44d660800000000000000
+      internalID: 7409629376369071843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_58
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 315
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5db649ba879076f0800000000000000
+      internalID: -688884120917983910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_59
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 325
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820354971c17f4100800000000000000
+      internalID: 94419192975274024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_60
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 333
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af20f689b67e03750800000000000000
+      internalID: 6282775929486770938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_61
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 329
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6fc33f8eeab1320800000000000000
+      internalID: 2529807931235170030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_62
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 327
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c705753a8f51840800000000000000
+      internalID: 5194331125669985398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_63
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 311
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a8828bae0e8a540800000000000000
+      internalID: 5019509083421051492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_64
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 305
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312638d2e949edcb0800000000000000
+      internalID: -4837265542660005357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_65
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 52
+        width: 327
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd044942803ecce0800000000000000
+      internalID: -1383114699423085058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_66
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 302
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a273dcce2dec30b70800000000000000
+      internalID: 8864155896906594090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_67
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 294
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283c8c98d4a48c130800000000000000
+      internalID: 3587198800085173122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_68
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 18
+        width: 229
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b0e0e0f89e50600800000000000000
+      internalID: 434009739736517488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_69
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 274
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d407ec83b2ff567c0800000000000000
+      internalID: -4078573326412386227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_70
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 274
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1da55b814f38a40800000000000000
+      internalID: 5369403567714783676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_71
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 264
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d61842ca000b0d0800000000000000
+      internalID: -3409224178572628602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_72
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 250
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f153f99fedd5bee0800000000000000
+      internalID: -1245845700748291594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_73
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 9
+        width: 213
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde67e9df8d1f8120800000000000000
+      internalID: 2418184028594597599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_74
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 230
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb787f53f3a081f0800000000000000
+      internalID: -1044654847875843137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_75
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 225
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912ac4fcff5a7e460800000000000000
+      internalID: 7270962641526104601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_76
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 209
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0702e539abaf59d0800000000000000
+      internalID: -2783317301449849077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_77
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 163
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24374f40332a65fa0800000000000000
+      internalID: -5812279929064885438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_78
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 145
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf5f8963046f1c30800000000000000
+      internalID: 4332291332372389821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark-mage-body-sheet-v2_79
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 0
+        width: 324
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4883e28a590756f10800000000000000
+      internalID: 2262338175897581700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dark-mage-body-sheet-v2_0: 5237401097825941638
+      dark-mage-body-sheet-v2_1: -2559335584978683078
+      dark-mage-body-sheet-v2_10: 3288982420473479493
+      dark-mage-body-sheet-v2_11: 2891027162476871782
+      dark-mage-body-sheet-v2_12: 1438516444201685897
+      dark-mage-body-sheet-v2_13: -8643997604398469207
+      dark-mage-body-sheet-v2_14: -7013203837778919198
+      dark-mage-body-sheet-v2_15: -2114264665285392330
+      dark-mage-body-sheet-v2_16: -8575398587800413133
+      dark-mage-body-sheet-v2_17: 6155208507037660799
+      dark-mage-body-sheet-v2_18: 6330162377989904407
+      dark-mage-body-sheet-v2_19: 509197450352823392
+      dark-mage-body-sheet-v2_2: -8531438159140903054
+      dark-mage-body-sheet-v2_20: 5857042916174348602
+      dark-mage-body-sheet-v2_21: -5788270409199840817
+      dark-mage-body-sheet-v2_22: 7176364788532342175
+      dark-mage-body-sheet-v2_23: -5793009029497700357
+      dark-mage-body-sheet-v2_24: 1923998710018726921
+      dark-mage-body-sheet-v2_25: 111693538145334972
+      dark-mage-body-sheet-v2_26: -3502134701957827067
+      dark-mage-body-sheet-v2_27: 727436819394148589
+      dark-mage-body-sheet-v2_28: -2514114146224845713
+      dark-mage-body-sheet-v2_29: -6692800950265771902
+      dark-mage-body-sheet-v2_3: 4620922372974151760
+      dark-mage-body-sheet-v2_30: -8626625676186038437
+      dark-mage-body-sheet-v2_31: 848445399631934965
+      dark-mage-body-sheet-v2_32: -3580002740908917456
+      dark-mage-body-sheet-v2_33: -7584067026663579096
+      dark-mage-body-sheet-v2_34: 8114043947919936114
+      dark-mage-body-sheet-v2_35: 4709946708289193565
+      dark-mage-body-sheet-v2_36: -3616058823685901999
+      dark-mage-body-sheet-v2_37: -1351799040595756466
+      dark-mage-body-sheet-v2_38: -6649319844203999087
+      dark-mage-body-sheet-v2_39: -7529073807366226459
+      dark-mage-body-sheet-v2_4: -650577038899734109
+      dark-mage-body-sheet-v2_40: -472534085960961556
+      dark-mage-body-sheet-v2_41: -1128468584530626348
+      dark-mage-body-sheet-v2_42: 7716629089010843431
+      dark-mage-body-sheet-v2_43: -5880715717241468070
+      dark-mage-body-sheet-v2_44: -7909727093844891530
+      dark-mage-body-sheet-v2_45: -9073316992833450378
+      dark-mage-body-sheet-v2_46: 6704317672810011231
+      dark-mage-body-sheet-v2_47: 8807047868921985460
+      dark-mage-body-sheet-v2_48: 7443235435417368995
+      dark-mage-body-sheet-v2_49: 2328888155802134799
+      dark-mage-body-sheet-v2_5: -5746602595742499903
+      dark-mage-body-sheet-v2_50: 7805035043514752095
+      dark-mage-body-sheet-v2_51: -1636734462453594008
+      dark-mage-body-sheet-v2_52: -7687655167532519030
+      dark-mage-body-sheet-v2_53: -706297279948224419
+      dark-mage-body-sheet-v2_54: -6675482843389155604
+      dark-mage-body-sheet-v2_55: -7144662589316114048
+      dark-mage-body-sheet-v2_56: -5458148206315193838
+      dark-mage-body-sheet-v2_57: 7409629376369071843
+      dark-mage-body-sheet-v2_58: -688884120917983910
+      dark-mage-body-sheet-v2_59: 94419192975274024
+      dark-mage-body-sheet-v2_6: 766025480742970570
+      dark-mage-body-sheet-v2_60: 6282775929486770938
+      dark-mage-body-sheet-v2_61: 2529807931235170030
+      dark-mage-body-sheet-v2_62: 5194331125669985398
+      dark-mage-body-sheet-v2_63: 5019509083421051492
+      dark-mage-body-sheet-v2_64: -4837265542660005357
+      dark-mage-body-sheet-v2_65: -1383114699423085058
+      dark-mage-body-sheet-v2_66: 8864155896906594090
+      dark-mage-body-sheet-v2_67: 3587198800085173122
+      dark-mage-body-sheet-v2_68: 434009739736517488
+      dark-mage-body-sheet-v2_69: -4078573326412386227
+      dark-mage-body-sheet-v2_7: 5816302446113413284
+      dark-mage-body-sheet-v2_70: 5369403567714783676
+      dark-mage-body-sheet-v2_71: -3409224178572628602
+      dark-mage-body-sheet-v2_72: -1245845700748291594
+      dark-mage-body-sheet-v2_73: 2418184028594597599
+      dark-mage-body-sheet-v2_74: -1044654847875843137
+      dark-mage-body-sheet-v2_75: 7270962641526104601
+      dark-mage-body-sheet-v2_76: -2783317301449849077
+      dark-mage-body-sheet-v2_77: -5812279929064885438
+      dark-mage-body-sheet-v2_78: 4332291332372389821
+      dark-mage-body-sheet-v2_79: 2262338175897581700
+      dark-mage-body-sheet-v2_8: -8960385020182512319
+      dark-mage-body-sheet-v2_9: -3330231183668291994
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

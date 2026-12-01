@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stick-card-roguelike.local/schemas/campaign-generation-worker-response.schema.json",
+  "title": "Campaign generation worker response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["formatVersion", "provider", "model", "providerRequestId", "nodes", "entryNodeIds"],
+  "properties": {
+    "formatVersion": { "const": 2 },
+    "provider": { "type": "string", "minLength": 1, "maxLength": 160 },
+    "model": { "type": "string", "minLength": 1, "maxLength": 160 },
+    "providerRequestId": { "type": "string", "minLength": 1, "maxLength": 160 },
+    "nodes": { "$ref": "#/$defs/nodes" },
+    "entryNodeIds": { "$ref": "#/$defs/entryNodeIds" }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$", "maxLength": 64 },
+    "referenceId": { "type": "string", "pattern": "^[a-z][a-z0-9]*(?:[.\\/-][a-z0-9]+)*$", "maxLength": 96 },
+    "reward": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "templateId"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "templateId": { "$ref": "#/$defs/referenceId" }
+      }
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "displayName", "description", "kind", "encounterId", "nextNodeIds", "rewards"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "kind": { "enum": ["Battle", "Reward", "EliteBattle", "BossBattle"] },
+        "encounterId": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/referenceId" }] },
+        "nextNodeIds": { "type": "array", "maxItems": 3, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+        "rewards": { "type": "array", "maxItems": 3, "items": { "$ref": "#/$defs/reward" } }
+      }
+    },
+    "nodes": { "type": "array", "minItems": 1, "maxItems": 12, "items": { "$ref": "#/$defs/node" } },
+    "entryNodeIds": { "type": "array", "minItems": 1, "maxItems": 1, "items": { "$ref": "#/$defs/id" } },
+    "draft": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nodes", "entryNodeIds"],
+      "properties": {
+        "nodes": { "$ref": "#/$defs/nodes" },
+        "entryNodeIds": { "$ref": "#/$defs/entryNodeIds" }
+      }
+    }
+  }
+}

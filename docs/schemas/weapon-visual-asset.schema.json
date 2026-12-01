@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stick-card-roguelike.local/schemas/weapon-visual-asset.schema.json",
+  "title": "Weapon Visual Asset Manifest",
+  "description": "Presentation-only metadata for one validated generated weapon PNG.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "formatVersion",
+    "visualAssetId",
+    "displayName",
+    "weaponClassId",
+    "imageFileName",
+    "displayWidth",
+    "displayHeight",
+    "gripX",
+    "gripY",
+    "primaryColor",
+    "accentColor",
+    "trailColor"
+  ],
+  "properties": {
+    "formatVersion": {
+      "const": 2
+    },
+    "visualAssetId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^[^\\x00-\\x1F\\x7F]+$"
+    },
+    "displayName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^[^\\x00-\\x1F\\x7F]+$"
+    },
+    "weaponClassId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$"
+    },
+    "imageFileName": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 128,
+      "pattern": "^[^/\\\\:]+\\.[pP][nN][gG]$"
+    },
+    "displayWidth": {
+      "type": "number",
+      "minimum": 8,
+      "maximum": 256
+    },
+    "displayHeight": {
+      "type": "number",
+      "minimum": 32,
+      "maximum": 320
+    },
+    "gripX": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "gripY": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 0.35
+    },
+    "primaryColor": {
+      "$ref": "#/$defs/color"
+    },
+    "accentColor": {
+      "$ref": "#/$defs/color"
+    },
+    "trailColor": {
+      "$ref": "#/$defs/color"
+    }
+  },
+  "$defs": {
+    "color": {
+      "type": "string",
+      "pattern": "^#?(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})$"
+    }
+  }
+}

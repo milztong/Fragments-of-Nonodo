@@ -1,0 +1,29 @@
+{
+  "name": "StickCardRoguelike.UnityClient.Tests",
+  "rootNamespace": "StickCardRoguelike.UnityClient.Tests",
+  "references": [
+    "StickCardRoguelike.UnityClient",
+    "StickCardRoguelike.UnityClient.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Game.Domain.dll",
+    "Game.Application.dll",
+    "Game.Content.dll",
+    "Game.Generation.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

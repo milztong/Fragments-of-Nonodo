@@ -1,0 +1,280 @@
+{
+  "profiles": [
+    {
+      "motionPrefix": "duel.light.triple",
+      "characterId": "Rain",
+      "attacker": [
+        "LightRunIn",
+        "LightLowPlant",
+        "LightSpinBack",
+        "LightSpinBack",
+        "LightSweepHigh",
+        "LightCrossReady",
+        "LightSpinThrough",
+        "LightSweepHigh",
+        "LightCrossReady",
+        "LightSpinThrough",
+        "LightSweepWide",
+        "LightRunOut"
+      ],
+      "defender": [
+        "Guard",
+        "GuardHigh",
+        "GuardHigh",
+        "GuardHigh",
+        "HitHigh",
+        "GuardLow",
+        "GuardLow",
+        "HitLow",
+        "GuardHigh",
+        "GuardHigh",
+        "HitHigh",
+        "HitHigh"
+      ],
+      "attackerFrameWeights": [0.7, 1.0, 0.8, 0.6, 0.8, 0.8, 1.0, 0.8, 0.8, 0.9, 0.8, 1.0],
+      "defenderFrameWeights": [0.7, 1.0, 0.8, 0.6, 0.8, 0.8, 1.0, 0.8, 0.8, 0.9, 0.8, 1.0]
+    },
+    {
+      "motionPrefix": "duel.light.triple",
+      "attacker": [
+        "AdvanceLead",
+        "Windup",
+        "Windup",
+        "Windup",
+        "SlashHigh",
+        "AdvanceRear",
+        "AdvanceRear",
+        "SlashLow",
+        "Pressure",
+        "AdvanceLead",
+        "SlashThrust",
+        "Pressure"
+      ],
+      "defender": [
+        "Guard",
+        "GuardHigh",
+        "GuardHigh",
+        "GuardHigh",
+        "HitHigh",
+        "GuardLow",
+        "GuardLow",
+        "HitLow",
+        "GuardHigh",
+        "GuardHigh",
+        "HitHigh",
+        "HitHigh"
+      ],
+      "attackerFrameWeights": [0.7, 1.0, 0.8, 0.6, 0.8, 0.8, 1.0, 0.8, 0.8, 0.9, 0.8, 1.0],
+      "defenderFrameWeights": [0.7, 1.0, 0.8, 0.6, 0.8, 0.8, 1.0, 0.8, 0.8, 0.9, 0.8, 1.0]
+    },
+    {
+      "motionPrefix": "duel.heavy",
+      "attacker": [
+        "Guard",
+        "Windup",
+        "Windup",
+        "GuardHigh",
+        "SlashHigh",
+        "SlashLow",
+        "Pressure"
+      ],
+      "defender": [
+        "Guard",
+        "GuardHigh",
+        "GuardHigh",
+        "GuardLow",
+        "HitHigh",
+        "HitLow",
+        "HitHigh"
+      ]
+    },
+    {
+      "motionPrefix": "duel.class",
+      "characterId": "Rain",
+      "attacker": [
+        "Guard",
+        "Windup",
+        "CounterReady",
+        "GuardHigh",
+        "SlashThrust",
+        "SlashLow",
+        "Pressure"
+      ],
+      "defender": [
+        "Guard",
+        "GuardHigh",
+        "GuardLow",
+        "HitHigh",
+        "Recoil",
+        "HitLow",
+        "HitHigh"
+      ]
+    },
+    {
+      "motionPrefix": "duel.class",
+      "characterId": "Lasswell",
+      "attacker": [
+        "GuardLow",
+        "Guard",
+        "GuardHigh",
+        "Pressure",
+        "SlashHigh",
+        "SlashLow",
+        "Pressure"
+      ],
+      "defender": [
+        "Guard",
+        "GuardHigh",
+        "GuardLow",
+        "HitHigh",
+        "Recoil",
+        "HitLow",
+        "HitHigh"
+      ]
+    },
+    {
+      "motionPrefix": "duel.phase.dark-awakening",
+      "characterId": "Lasswell",
+      "attacker": [
+        "GuardLow",
+        "GuardLow",
+        "Guard",
+        "GuardHigh",
+        "Airborne",
+        "CounterReady",
+        "Pressure",
+        "CounterReady",
+        "CounterReady"
+      ],
+      "defender": [
+        "Guard",
+        "Guard",
+        "GuardLow",
+        "GuardLow",
+        "Recoil",
+        "GuardHigh",
+        "GuardHigh",
+        "Guard",
+        "Guard"
+      ]
+    },
+    {
+      "motionPrefix": "duel.phase.dark-awakening",
+      "characterId": "Rain",
+      "attacker": [
+        "GuardLow",
+        "Guard",
+        "GuardHigh",
+        "CounterReady",
+        "Airborne",
+        "Pressure",
+        "CounterReady",
+        "CounterReady",
+        "CounterReady"
+      ],
+      "defender": [
+        "Guard",
+        "Guard",
+        "GuardLow",
+        "GuardLow",
+        "Recoil",
+        "GuardHigh",
+        "GuardHigh",
+        "Guard",
+        "Guard"
+      ]
+    },
+    {
+      "motionPrefix": "duel.boss.abyss-volley",
+      "attacker": [
+        "CounterReady",
+        "GuardHigh",
+        "SlashHigh",
+        "GuardHigh",
+        "SlashLow",
+        "GuardHigh",
+        "SlashThrust",
+        "Pressure",
+        "Pressure"
+      ],
+      "defender": [
+        "Guard",
+        "GuardHigh",
+        "HitHigh",
+        "GuardLow",
+        "HitLow",
+        "GuardHigh",
+        "HitHigh",
+        "HitLow",
+        "HitHigh"
+      ]
+    },
+    {
+      "motionPrefix": "duel.boss.rift-pulse",
+      "attacker": [
+        "Pressure",
+        "GuardLow",
+        "Airborne",
+        "SlashLow",
+        "CounterReady",
+        "Pressure",
+        "Pressure"
+      ],
+      "defender": [
+        "HitHigh",
+        "GuardLow",
+        "Recoil",
+        "HitLow",
+        "HitHigh",
+        "Recoil",
+        "HitHigh"
+      ]
+    },
+    {
+      "motionPrefix": "duel.boss.starless-lance",
+      "attacker": [
+        "Pressure",
+        "GuardLow",
+        "Windup",
+        "CounterReady",
+        "SlashThrust",
+        "Pressure",
+        "Pressure"
+      ],
+      "defender": [
+        "HitHigh",
+        "Guard",
+        "GuardHigh",
+        "GuardLow",
+        "HitHigh",
+        "Recoil",
+        "HitLow"
+      ]
+    },
+    {
+      "motionPrefix": "duel.boss.world-eclipse",
+      "attacker": [
+        "Pressure",
+        "GuardLow",
+        "Windup",
+        "Airborne",
+        "GuardHigh",
+        "SlashHigh",
+        "SlashLow",
+        "SlashThrust",
+        "Pressure"
+      ],
+      "defender": [
+        "HitHigh",
+        "GuardLow",
+        "GuardHigh",
+        "GuardHigh",
+        "Recoil",
+        "HitHigh",
+        "HitLow",
+        "Recoil",
+        "Grounded"
+      ]
+    }
+  ]
+}

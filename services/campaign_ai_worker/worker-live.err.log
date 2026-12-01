@@ -1,0 +1,2 @@
+2026-10-22 22:02:19,488 INFO Campaign AI worker listening on http://127.0.0.1:8766
+2026-10-22 22:02:55,953 INFO 127.0.0.1 - "POST /v1/campaigns/generate HTTP/1.1" 200 -

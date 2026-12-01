@@ -1,0 +1,35 @@
+{
+  "formatVersion": 2,
+  "requestId": "solar-knight-sword-001",
+  "weaponClassId": "weapon.one-handed-sword",
+  "rigProfile": "Blade",
+  "shapeDescription": "Exactly one complete medieval arming sword. Blade points straight upward. Crossguard above a visible leather grip and pommel at bottom.",
+  "theme": "Solar knight ceremonial blade",
+  "material": "Polished steel with amber crystal details",
+  "rarity": "Rare",
+  "colorPalette": [
+    "#F5F2DC",
+    "#F2B84B",
+    "#334455"
+  ],
+  "canvas": {
+    "width": 512,
+    "height": 1024,
+    "orientation": "Portrait"
+  },
+  "allowedBounds": {
+    "x": 0.08,
+    "y": 0.03,
+    "width": 0.84,
+    "height": 0.94
+  },
+  "gripArea": {
+    "x": 0.42,
+    "y": 0.03,
+    "width": 0.16,
+    "height": 0.1
+  },
+  "outlineStyle": "Clean",
+  "lightDirection": "UpperLeft",
+  "variationSeed": 42
+}
